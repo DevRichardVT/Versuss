@@ -5,7 +5,7 @@ const WHATSAPP_MESSAGE =
 
 export const CASE_ID = "case-autotec";
 
-export const WHATSAPP_URL = `https://wa.me/5554996807077?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+export const WHATSAPP_URL = `https://wa.me/5554991571915?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 export type CaseVideo = {
   slug: string;

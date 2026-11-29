@@ -33,7 +33,7 @@ Versuss does not sell generic content packages. It starts from how the client's 
 - Language: Brazilian Portuguese. Copy is fixed by the brief `[Versuss] LP NV2.pdf` (repo parent folder); do not rewrite factual copy without asking.
 - Page structure per brief: hero → problem (quality must show online) → team that guides and runs communication (4 steps) → benefits (professional audiovisual, value products/services, build authority) → Autotec case (before/after + videos) → monthly process → closing diagnosis CTA.
 - Header: VERSUSS wordmark, links "Ver case Autotec" and "Solicitar diagnóstico".
-- **All CTAs, including a floating WhatsApp button visible across the whole page, open WhatsApp directly with a prefilled message.** Number: (54) 99680-7077 → `https://wa.me/5554996807077`. Prefilled message: "Olá! Vim pelo site da Versuss e gostaria de solicitar um diagnóstico da presença digital da minha empresa."
+- **All CTAs, including a floating WhatsApp button visible across the whole page, open WhatsApp directly with a prefilled message.** Number: (54) 99157-1915 → `https://wa.me/5554991571915`. Prefilled message: "Olá! Vim pelo site da Versuss e gostaria de solicitar um diagnóstico da presença digital da minha empresa."
 - Autotec case needs **interactive video switching** across **six** videos with captions — Formação de mecânicos, Conhecimento técnico, Tecnologia na oficina, Estrutura e conforto, História da Autotec, and `História 2` (placeholder title "História da Autotec (parte 2)", no caption, until the user provides one).
 - Source videos are 68–176 MB each (~690 MB total): transcode with ffmpeg to web-weight files plus poster frames before shipping; never ship the originals.
 
