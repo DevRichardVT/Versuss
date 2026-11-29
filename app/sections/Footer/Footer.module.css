@@ -1,0 +1,63 @@
+.footer {
+  color: var(--on-dark-muted);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  max-width: var(--max);
+  margin-inline: auto;
+  /* Bottom room clears the fixed WhatsApp button (60px + 24px offset), so it never sits on the credit. */
+  padding: calc(var(--seam) + 24px) var(--gutter) 108px;
+}
+
+.logo {
+  width: 210px;
+  height: auto;
+}
+
+.meta {
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+}
+
+.copy {
+  font-size: 0.85rem;
+}
+
+.credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: rgb(235 228 220 / 0.6);
+}
+.credit strong {
+  font-weight: 600;
+  color: var(--on-dark-muted);
+}
+
+.mark {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: var(--linen);
+  stroke-width: 1.6;
+  stroke-linejoin: miter;
+  stroke-linecap: square;
+  opacity: 0.8;
+}
+
+@media (max-width: 860px) {
+  .inner {
+    padding-bottom: 96px;
+  }
+  .meta {
+    justify-items: start;
+  }
+}

@@ -1,0 +1,264 @@
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+}
+.tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid var(--on-dark-line);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--on-dark-muted);
+}
+.tagDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.month {
+  position: relative;
+  width: 100%;
+  max-width: clamp(560px, 43vw, 700px);
+  justify-self: end;
+  min-height: clamp(600px, 41vw, 680px);
+}
+
+.videoCard {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  aspect-ratio: 9 / 15;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #1a1714;
+  box-shadow: var(--shadow-lift);
+}
+.videoMedia {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
+  filter: sepia(0.3) saturate(0.7) brightness(0.85);
+}
+.videoCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(20 16 13 / 0.85), transparent 55%);
+  pointer-events: none;
+}
+.videoBadge {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgb(20 16 13 / 0.6);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.videoTitle {
+  position: absolute;
+  z-index: 2;
+  left: 22px;
+  right: 22px;
+  bottom: 24px;
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  font-weight: 700;
+  line-height: 1.18;
+  color: var(--linen);
+  pointer-events: none;
+}
+
+.calendar {
+  position: absolute;
+  z-index: 2;
+  top: 6%;
+  right: 0;
+  width: 52%;
+  padding: 20px 20px 16px;
+  border-radius: 22px;
+  background: var(--linen-card);
+  color: var(--carbon);
+  box-shadow: var(--shadow-lift);
+}
+.calHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.calHead p {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.calIcon {
+  width: 18px;
+  height: 18px;
+}
+.calGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px 2px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.calWeek {
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: rgb(37 33 30 / 0.78);
+}
+.calDay {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 28px;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border-radius: 50%;
+  font-size: 0.68rem;
+  color: rgb(37 33 30 / 0.7);
+}
+.calDay[data-ev] {
+  color: var(--linen);
+  font-weight: 700;
+}
+.calDay[data-ev="gravacao"],
+.calLegend [data-ev="gravacao"]::before {
+  background: var(--mahogany);
+}
+.calDay[data-ev="publicacao"],
+.calLegend [data-ev="publicacao"]::before {
+  background: var(--dusk);
+}
+.calDay[data-ev="reuniao"],
+.calLegend [data-ev="reuniao"]::before {
+  background: var(--carbon);
+}
+.calLegend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  font-size: 0.64rem;
+  color: rgb(37 33 30 / 0.72);
+}
+.calLegend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.calLegend li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.benefits {
+  position: absolute;
+  right: 0;
+  bottom: 4%;
+  width: 46%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px 8px 8px;
+  border: 1px solid var(--on-dark-line);
+  border-radius: 999px;
+  background: var(--carbon-raised);
+  font-size: 0.84rem;
+  line-height: 1.3;
+  color: var(--on-dark-muted);
+}
+.benefitIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: var(--linen);
+}
+.benefitIcon svg {
+  width: 18px;
+  height: 18px;
+}
+.benefitIconLight {
+  background: var(--linen);
+  color: var(--carbon);
+}
+
+@media (max-width: 960px) {
+  .month {
+    justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .month {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    max-width: 480px;
+  }
+  .videoCard {
+    position: relative;
+    width: 66%;
+  }
+  .calendar {
+    position: relative;
+    top: auto;
+    width: 82%;
+    margin: -34% 0 0 auto;
+  }
+  /* The calendar overlaps the card's lower half here, so the title moves to the top. */
+  .videoTitle {
+    top: 22px;
+    bottom: auto;
+  }
+  .videoCard::after {
+    background: linear-gradient(to bottom, rgb(20 16 13 / 0.85), transparent 55%);
+  }
+  .benefits {
+    position: static;
+    width: 100%;
+    margin-top: 24px;
+  }
+}
+
+.badgeDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mahogany-glow);
+}

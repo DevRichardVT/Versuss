@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T12:00:00Z",
+  "title": "Design System: Versuss",
+  "extensions": {
+    "colorMeta": {
+      "carbon-black": {
+        "role": "primary",
+        "displayName": "Carbon Black",
+        "canonical": "#25211e",
+        "tonalRamp": [
+          "#0d0b0a",
+          "#171412",
+          "#25211e",
+          "#38332f",
+          "#524c46",
+          "#7a736b",
+          "#a8a199",
+          "#d6d1ca"
+        ]
+      },
+      "carbon-hero": {
+        "role": "neutral",
+        "displayName": "Hero Carbon",
+        "canonical": "#2e2c2a",
+        "tonalRamp": [
+          "#0f0e0d",
+          "#1a1918",
+          "#2e2c2a",
+          "#44413e",
+          "#5f5b57",
+          "#85817c",
+          "#b0ada9",
+          "#dcdad7"
+        ]
+      },
+      "carbon-raised": {
+        "role": "neutral",
+        "displayName": "Raised Carbon",
+        "canonical": "#302b27",
+        "tonalRamp": [
+          "#100e0d",
+          "#1c1917",
+          "#302b27",
+          "#463f39",
+          "#625a52",
+          "#888077",
+          "#b3ada6",
+          "#dedad5"
+        ]
+      },
+      "linen": {
+        "role": "neutral",
+        "displayName": "Linen",
+        "canonical": "#ebe4dc",
+        "tonalRamp": [
+          "#4a4239",
+          "#6b6155",
+          "#8f8475",
+          "#b3a898",
+          "#cfc5b8",
+          "#e2d9cf",
+          "#ebe4dc",
+          "#f7f3ee"
+        ]
+      },
+      "dusk-blue": {
+        "role": "secondary",
+        "displayName": "Dusk Blue",
+        "canonical": "#48578e",
+        "tonalRamp": [
+          "#141a30",
+          "#202a4b",
+          "#35416f",
+          "#48578e",
+          "#55669f",
+          "#8e9bd0",
+          "#bcc4e6",
+          "#e3e7f5"
+        ]
+      },
+      "rich-mahogany": {
+        "role": "tertiary",
+        "displayName": "Rich Mahogany",
+        "canonical": "#301015",
+        "tonalRamp": [
+          "#120508",
+          "#1f0a0e",
+          "#301015",
+          "#4a1a21",
+          "#7a2f39",
+          "#a5404d",
+          "#cf8791",
+          "#ecc9ce"
+        ]
+      },
+      "mock-screen": {
+        "role": "neutral",
+        "displayName": "Mockup Screen",
+        "canonical": "#fbf8f5",
+        "tonalRamp": [
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5",
+          "#fbf8f5"
+        ]
+      },
+      "mock-ring": {
+        "role": "neutral",
+        "displayName": "Mockup Ring",
+        "canonical": "#d4ccc3",
+        "tonalRamp": [
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3",
+          "#d4ccc3"
+        ]
+      },
+      "mock-bezel-black": {
+        "role": "neutral",
+        "displayName": "Mockup Bezel Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000"
+        ]
+      },
+      "instagram-glyph-magenta": {
+        "role": "neutral",
+        "displayName": "Instagram Glyph Magenta",
+        "canonical": "#c13584",
+        "tonalRamp": [
+          "#c13584",
+          "#c13584",
+          "#c13584",
+          "#c13584",
+          "#c13584",
+          "#c13584",
+          "#c13584",
+          "#c13584"
+        ]
+      },
+      "dusk-wash": {
+        "role": "secondary",
+        "displayName": "Dusk Wash",
+        "canonical": "#e2e3ee",
+        "purpose": "Highlighted comment card (the one liked by the author). Surface only, never a field."
+      },
+      "linen-card": {
+        "displayName": "Linen Card",
+        "canonical": "#f4efe9"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline, light weight with one bold phrase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, light weight with one bold phrase."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Carousel and step titles, bold."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, 58ch measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tags, badges, calendar and counter text."
+      },
+      "initial": {
+        "displayName": "Initial",
+        "purpose": "Single enlarged Caslon capital opening a headline."
+      }
+    },
+    "shadows": [
+      {
+        "name": "soft",
+        "value": "0 18px 40px -18px rgb(20 14 10 / 0.45)",
+        "purpose": "Resting CTAs, callouts, pills."
+      },
+      {
+        "name": "lift",
+        "value": "0 30px 60px -24px rgb(20 14 10 / 0.55)",
+        "purpose": "Hovered CTAs, phone frames, video card, calendar."
+      },
+      {
+        "name": "bubble",
+        "value": "0 30px 50px -30px rgb(0 0 0 / 0.7)",
+        "purpose": "Large circular step discs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All entrances, hovers and carousel moves."
+      },
+      {
+        "name": "state",
+        "value": "200ms to 350ms",
+        "purpose": "Hover and focus feedback."
+      },
+      {
+        "name": "hero-in",
+        "value": "1100ms ease-out, 90ms stagger, translateY(22px)",
+        "purpose": "The page’s one load moment."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 800ms, transform 1000ms (translateY 32px or scale 0.86), 80ms stagger per batch (max 5), set by Reveal",
+        "purpose": "Scroll reveal, armed only once JS runs; transform and opacity only."
+      },
+      {
+        "name": "drift",
+        "value": "translate ±18–36px linked to view() timeline",
+        "purpose": "Parallax on the audiovisual photo, lens, profile ring and closing rings; absent under reduced motion or without scroll-timeline support."
+      },
+      {
+        "name": "header-compact",
+        "value": "450ms ease-out: padding 28px to 13px, logo scale 0.82, backdrop layer opacity 0 to 1",
+        "purpose": "Header turns into a compact translucent carbon bar once the page scrolls past 24px."
+      },
+      {
+        "name": "comment-hover",
+        "value": "450ms ease-out: card translateY(-5px) rotate(±0.7deg), shadow soft to lift, siblings opacity 0.72; heart beats 650ms",
+        "purpose": "Tactile feedback on the comment cards, hover-capable pointers only."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "carousel",
+        "value": "640px"
+      },
+      {
+        "name": "mobile-nav",
+        "value": "560px"
+      },
+      {
+        "name": "stack",
+        "value": "860px"
+      },
+      {
+        "name": "collapse",
+        "value": "1100px"
+      }
+    ],
+    "seam": {
+      "value": "--seam: clamp(64px, 7vw, 112px); sine-eased color-mix ramp (50/31/15/4/0%) each side of a Carbon/Linen boundary",
+      "purpose": "Functional blend between alternating fields; computed from DOM order with [data-field] neighbour selectors in globals.css."
+    }
+  },
+  "components": [
+    {
+      "name": "CTA Pill (linen)",
+      "kind": "button",
+      "refersTo": "cta-linen",
+      "description": "Primary action on Carbon fields: linen pill with a Dusk arrow disc.",
+      "html": "<a class=\"ds-cta\" href=\"#\">Solicitar diagnóstico <span class=\"ds-disc\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
+      "css": ".ds-cta{display:inline-flex;align-items:center;gap:22px;min-height:58px;padding:8px 8px 8px 28px;border-radius:999px;background:#ebe4dc;color:#25211e;font-weight:700;font-size:1rem;text-decoration:none;box-shadow:0 18px 40px -18px rgb(20 14 10/.45);transition:background-color 250ms,box-shadow 250ms,transform 250ms cubic-bezier(.16,1,.3,1)}.ds-cta:hover{background:#f4efe9;transform:translateY(-2px);box-shadow:0 30px 60px -24px rgb(20 14 10/.55)}.ds-cta:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}.ds-disc{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#48578e;color:#ebe4dc;transition:transform 350ms cubic-bezier(.16,1,.3,1)}.ds-cta:hover .ds-disc{transform:translateX(4px)}.ds-disc svg{width:18px;height:18px}"
+    },
+    {
+      "name": "CTA Pill (dark)",
+      "kind": "button",
+      "refersTo": "cta-dark",
+      "description": "Primary action on Linen fields.",
+      "html": "<a class=\"ds-cta-dark\" href=\"#\">Solicitar diagnóstico <span class=\"ds-disc2\"></span></a>",
+      "css": ".ds-cta-dark{display:inline-flex;align-items:center;gap:22px;min-height:58px;padding:8px 8px 8px 28px;border-radius:999px;background:#25211e;color:#ebe4dc;font-weight:700;text-decoration:none;box-shadow:0 18px 40px -18px rgb(20 14 10/.45);transition:background-color 250ms,transform 250ms}.ds-cta-dark:hover{background:#36302b;transform:translateY(-2px)}.ds-cta-dark:focus-visible{outline:2px solid #48578e;outline-offset:3px}.ds-disc2{width:42px;height:42px;border-radius:50%;background:#48578e}"
+    },
+    {
+      "name": "Header CTA",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "Compact Dusk pill in the top bar.",
+      "html": "<a class=\"ds-nav-cta\" href=\"#\">Solicitar diagnóstico</a>",
+      "css": ".ds-nav-cta{display:inline-block;padding:11px 22px;border-radius:999px;background:#48578e;color:#ebe4dc;font-size:.9rem;font-weight:600;text-decoration:none;transition:background-color 200ms}.ds-nav-cta:hover{background:#55669f}.ds-nav-cta:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}"
+    },
+    {
+      "name": "Callout",
+      "kind": "card",
+      "refersTo": "callout",
+      "description": "Carbon statement card with a Dusk Light dot.",
+      "html": "<div class=\"ds-callout\"><i class=\"ds-dot\"></i><p><strong>Seus clientes</strong> avaliam online antes de comprar.</p></div>",
+      "css": ".ds-callout{display:flex;align-items:center;gap:16px;max-width:540px;padding:18px 26px;border-radius:22px;background:#25211e;color:rgb(235 228 220/.74);line-height:1.55;box-shadow:0 18px 40px -18px rgb(20 14 10/.45)}.ds-callout p{margin:0}.ds-callout strong{color:#ebe4dc}.ds-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#8e9bd0}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "description": "Outlined uppercase pill with a colored dot, on dark fields.",
+      "html": "<span class=\"ds-tag\"><i></i>Gravação</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid rgb(235 228 220/.22);border-radius:999px;background:#25211e;font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgb(235 228 220/.74)}.ds-tag i{width:6px;height:6px;border-radius:50%;background:#a5404d}"
+    },
+    {
+      "name": "Benefit Pill",
+      "kind": "chip",
+      "refersTo": "benefit-pill",
+      "description": "Raised Carbon row with a circular icon holder.",
+      "html": "<div class=\"ds-benefit\"><span class=\"ds-bicon\"></span>Calendário mensal completo</div>",
+      "css": ".ds-benefit{display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border:1px solid rgb(235 228 220/.22);border-radius:999px;background:#302b27;font-size:.84rem;color:rgb(235 228 220/.74)}.ds-bicon{width:38px;height:38px;border-radius:50%;background:#48578e}"
+    },
+    {
+      "name": "Step Circle",
+      "kind": "custom",
+      "description": "Ring-diagram step: solid circle in a brand color with number, title and short text.",
+      "html": "<div class=\"ds-step\"><span>01</span><h3>Planejamos</h3><p>Entendemos o negócio.</p></div>",
+      "css": ".ds-step{width:200px;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:22px;border-radius:50%;text-align:center;background:#48578e;color:#ebe4dc;box-shadow:0 30px 50px -30px rgb(0 0 0/.7)}.ds-step span{font-size:.7rem;font-weight:600;letter-spacing:.16em;color:rgb(235 228 220/.95)}.ds-step h3{margin:0;font-size:1.2rem;font-weight:700;letter-spacing:-.015em}.ds-step p{margin:0;font-size:.78rem;line-height:1.38;color:rgb(235 228 220/.95)}"
+    },
+    {
+      "name": "Calendar Card",
+      "kind": "card",
+      "refersTo": "calendar-card",
+      "description": "Monthly calendar with colored day circles.",
+      "html": "<div class=\"ds-cal\"><p>Novembro</p><div class=\"ds-grid\"><b>D</b><b>S</b><b>T</b><b>Q</b><b>Q</b><b>S</b><b>S</b><i>3</i><i data-ev=\"g\">4</i><i>5</i><i data-ev=\"p\">6</i><i>7</i><i data-ev=\"r\">8</i><i>9</i></div></div>",
+      "css": ".ds-cal{width:260px;padding:20px;border-radius:22px;background:#f4efe9;color:#25211e;box-shadow:0 30px 60px -24px rgb(20 14 10/.55)}.ds-cal p{margin:0 0 12px;font-weight:700;font-size:.9rem}.ds-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px 2px;text-align:center;font-variant-numeric:tabular-nums}.ds-grid b{font-size:.6rem;color:rgb(37 33 30/.78)}.ds-grid i{display:grid;place-items:center;width:28px;aspect-ratio:1;margin-inline:auto;border-radius:50%;font-style:normal;font-size:.68rem;color:rgb(37 33 30/.7)}.ds-grid i[data-ev]{color:#ebe4dc;font-weight:700}.ds-grid i[data-ev=g]{background:#301015}.ds-grid i[data-ev=p]{background:#48578e}.ds-grid i[data-ev=r]{background:#25211e}"
+    },
+    {
+      "name": "Floating WhatsApp",
+      "kind": "button",
+      "refersTo": "whatsapp-fab",
+      "description": "Fixed Dusk circle bottom-right on every screen size.",
+      "html": "<a class=\"ds-fab\" href=\"#\" aria-label=\"WhatsApp\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"12\" cy=\"12\" r=\"6\"/></svg></a>",
+      "css": ".ds-fab{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#48578e;color:#ebe4dc;box-shadow:0 0 0 1px rgb(235 228 220/.3),0 16px 30px -10px rgb(20 14 10/.6);transition:transform 250ms cubic-bezier(.16,1,.3,1),background-color 200ms}.ds-fab:hover{background:#55669f;transform:translateY(-3px)}.ds-fab:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}.ds-fab svg{width:28px;height:28px}"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Carbon footer with logo and copyright.",
+      "html": "<footer class=\"ds-footer\"><span class=\"ds-flogo\">VERSUSS</span><p>© 2026 Versuss. Gestão de Presença Digital.</p></footer>",
+      "css": ".ds-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 40px;padding:44px 20px;background:#25211e;color:rgb(235 228 220/.74)}.ds-footer p{margin:0;font-size:.85rem}.ds-flogo{width:210px;font-weight:800;letter-spacing:.2em;color:#ebe4dc}"
+    },
+    {
+      "name": "Sticky Header",
+      "kind": "navigation",
+      "refersTo": "header-compact",
+      "description": "Fixed top bar. Transparent over the hero; after 24px of scroll it compacts and gains a Carbon 0.78 backdrop with 16px blur, a Linen 0.1 hairline and a soft shadow. Anchors land below it via scroll-padding-top: var(--header-h)."
+    },
+    {
+      "name": "Comment Card",
+      "kind": "card",
+      "refersTo": "comment-card",
+      "description": "Real Instagram comment rebuilt in page styling: Linen Card surface, 22px radius, 36px round avatar, bold username inline with verbatim text, meta row (age, likes, Responder). Cards stagger left and right in a list; on hover the card lifts and tilts, siblings recede and the heart beats. The author-liked comment uses Dusk Wash and a Mahogany Glow heart with its count."
+    },
+    {
+      "name": "Footer Credit",
+      "kind": "footer",
+      "refersTo": "footer-credit",
+      "description": "\"Powered by Teixeira\" in 0.72rem Linen 0.6, beside an original 22px outlined T monogram (1.6 stroke, mitered joins, Linen 0.8). Not a link."
+    }
+  ],
+  "narrative": {
+    "northStar": "The Two-Ring Studio",
+    "overview": "Versuss is a Brazilian Portuguese landing page for a digital presence management company. The page proves craft by playing the client's real work in frame instead of claiming it. Full-width fields alternate between Carbon Black and Linen. Dusk Blue and Rich Mahogany never fill a field. They appear only as solid circles. The brand's two-ring symbol is the recurring device: hero rings frame the photograph, a dotted ring diagram orbits the four process steps, and faint rings sit behind the closing call to action.",
+    "keyCharacteristics": [
+      "Alternating Carbon and Linen fields. Accent colors live only in solid circles and small pills.",
+      "Circle and pill geometry throughout. Rectangles are rare and always softly rounded.",
+      "Light-weight headlines (300) with one bold (700) phrase.",
+      "Soft, long, low-opacity shadows. No hard offsets.",
+      "Sepia monochrome photography and real video inside phone frames.",
+      "One load moment (hero stagger) and one scroll reveal. Everything else is state feedback."
+    ],
+    "rules": [
+      {
+        "name": "The Circles-Only Accent Rule",
+        "body": "Dusk Blue and Rich Mahogany are never full-width fields or section backgrounds. They appear as solid circles or small pills. Fields are Carbon or Linen.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Action Rule",
+        "body": "Dusk Blue means \"act\". Reserve it for CTAs, focus and the floating WhatsApp button, plus the data circles that share the palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light-Plus-One-Bold Rule",
+        "body": "Large type is light (300); one phrase per headline is bold (700). Never set a whole headline bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single Serif Rule",
+        "body": "The serif face appears only as one opening initial per headline. It is never body, label or UI text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft-Shadow Rule",
+        "body": "Shadows are tinted warm-black, offset only vertically, and heavily negative-spread. No hard offset or colored shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Mockup Exception Rule",
+        "body": "Non-brand colors and cqi-based radii and type are allowed only inside device mockups.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do alternate Carbon (#25211e) and Linen (#ebe4dc) as full-width fields.",
+      "Do keep Dusk Blue and Rich Mahogany as solid circles or small pills only.",
+      "Do use the pill CTA with an arrow disc for every action, and point every action at WhatsApp.",
+      "Do set large type at weight 300 with one bold phrase, and use the Caslon initial at most once per headline.",
+      "Do show real photography and video (sepia-toned, inside phone frames or cropped by the field edge) as proof.",
+      "Do keep shadows soft, vertical and warm-black.",
+      "Do honor prefers-reduced-motion (already handled globally) and keep content visible without JavaScript."
+    ],
+    "donts": [
+      "Don't fill a section with Dusk Blue or Mahogany.",
+      "Don't use hard offset shadows, gradients as decoration, or stock agency icon grids.",
+      "Don't invent metrics, testimonials, clients or pricing.",
+      "Don't retype the wordmark in a font. Use the supplied logo files.",
+      "Don't set the serif face anywhere except the single headline initial."
+    ]
+  }
+}

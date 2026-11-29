@@ -1,0 +1,186 @@
+.av {
+  overflow: hidden;
+  container-type: inline-size;
+  padding-top: calc(var(--seam) + clamp(4px, 1.5vw, 24px));
+}
+
+/* Shoot photo on the right: fades in from the left and melts away at the top and bottom. */
+.bg {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 28%, #000 58%),
+    linear-gradient(to bottom, transparent 0, #000 18%, #000 80%, transparent 98%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 28%, #000 58%),
+    linear-gradient(to bottom, transparent 0, #000 18%, #000 80%, transparent 98%);
+  mask-composite: intersect;
+}
+.bgImg {
+  object-fit: cover;
+  object-position: right bottom;
+  --drift: 36px;
+}
+
+/* Sized in container units so the whole word always fits the field, scrollbar or not. */
+.word {
+  position: relative;
+  /* Right edge follows the page container on wide screens. */
+  padding-inline: var(--gutter) max(clamp(10px, 1.6cqi, 28px), calc((100% - var(--max)) / 2 + var(--gutter)));
+  text-align: right;
+  white-space: nowrap;
+  font-size: min(8.4cqi, 8.5rem);
+  font-weight: 800;
+  line-height: 0.78;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--carbon);
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(24px, 3.4vw, 56px);
+  align-items: end;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: clamp(40px, 4vw, 64px) var(--gutter) 0;
+}
+
+/* The lens is a cut-out cropped at its base: feather that edge into the field. */
+.lens {
+  width: min(100%, 300px);
+  align-self: end;
+  mix-blend-mode: darken;
+  -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 76%, transparent 98%);
+  --drift: 18px;
+}
+.lens img {
+  width: 100%;
+  height: auto;
+}
+
+.mid {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: clamp(48px, 5vw, 80px);
+  container-type: inline-size;
+}
+
+.bubbles {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  aspect-ratio: 1 / 1.02;
+}
+.bubbles li {
+  position: absolute;
+  width: 52%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6cqi;
+  padding: 6cqi;
+  border-radius: 50%;
+  text-align: center;
+  font-size: clamp(0.95rem, 5cqi, 1.3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--linen);
+  box-shadow: 0 30px 50px -28px rgb(20 14 10 / 0.6);
+}
+.bubbles li span {
+  font-size: clamp(0.62rem, 2.8cqi, 0.76rem);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: rgb(235 228 220 / 0.78);
+}
+.b1 {
+  top: 0;
+  left: 12%;
+  background: var(--carbon);
+}
+.b2 {
+  top: 26%;
+  left: 48%;
+  background: var(--dusk);
+}
+.b2 span {
+  color: var(--linen);
+}
+.b3 {
+  top: 48%;
+  left: 4%;
+  background: var(--mahogany);
+}
+
+.text {
+  max-width: 36ch;
+  font-size: 1.03rem;
+  line-height: 1.65;
+  color: var(--on-light-muted);
+}
+.text strong {
+  color: var(--on-light);
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .bg {
+    display: none;
+  }
+  .word {
+    font-size: 14cqi;
+    padding-inline: 12px;
+    text-align: center;
+  }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 32px;
+  }
+  .lens {
+    order: 2;
+    width: 44%;
+    justify-self: center;
+  }
+  .mid {
+    order: 1;
+    padding-bottom: 0;
+  }
+  .bubbles {
+    width: 100%;
+    max-width: 400px;
+    margin-inline: auto;
+  }
+}
+
+/* Tablet: bubbles and copy sit beside the lens instead of leaving the right half empty. */
+@media (min-width: 620px) and (max-width: 860px) {
+  .grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  }
+  .lens {
+    order: 2;
+    width: min(100%, 240px);
+    justify-self: center;
+  }
+  .mid {
+    order: 1;
+  }
+  .bubbles {
+    margin-inline: 0;
+  }
+}

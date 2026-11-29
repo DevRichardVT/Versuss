@@ -1,0 +1,67 @@
+.case {
+  overflow: clip;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(32px, 4vw, 64px);
+  align-items: center;
+}
+
+.logo {
+  width: clamp(200px, 18vw, 250px);
+  margin-bottom: 4px;
+}
+.logo img {
+  width: 100%;
+  height: auto;
+}
+
+.beforeAfter {
+  display: grid;
+  gap: 14px;
+  margin: 4px 0 8px;
+}
+.beforeAfter > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.beforeAfter dt {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.before {
+  border: 1px solid rgb(37 33 30 / 0.35);
+  color: var(--on-light-muted);
+}
+.after {
+  background: var(--carbon);
+  color: var(--linen);
+}
+.beforeAfter dd {
+  margin: 0;
+  max-width: 40ch;
+  font-size: 0.97rem;
+  line-height: 1.5;
+  color: var(--on-light-muted);
+}
+
+.media {
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

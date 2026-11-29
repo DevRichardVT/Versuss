@@ -1,0 +1,179 @@
+.comments {
+  justify-self: end;
+  width: 100%;
+  max-width: 470px;
+  padding-bottom: clamp(48px, 5vw, 80px);
+}
+
+.label {
+  margin-bottom: 18px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--mahogany-ink);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+/* Staggered like the original screenshot: alternate cards sit to the right. */
+.item {
+  --tilt: -0.7deg;
+  width: 88%;
+}
+.item:nth-child(even) {
+  --tilt: 0.7deg;
+  margin-left: auto;
+}
+
+/* The li stays still under the pointer; the card inside carries the motion. */
+.card {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 16px 12px 14px;
+  border-radius: 22px;
+  background: var(--linen-card);
+  color: var(--carbon);
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform 450ms var(--ease-out),
+    box-shadow 450ms var(--ease-out),
+    opacity 300ms var(--ease-out);
+}
+.item[data-highlight] .card {
+  background: var(--dusk-wash);
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.body {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.user {
+  font-weight: 700;
+}
+.text {
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  color: var(--on-light-muted);
+}
+.head .meta {
+  display: inline;
+  margin: 0 0 0 4px;
+  font-size: 0.78rem;
+}
+.nowrap {
+  white-space: nowrap;
+}
+.strong {
+  font-weight: 700;
+}
+.byAuthor {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 3px;
+  vertical-align: -1px;
+  color: var(--mahogany-glow);
+}
+
+.heart {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding-top: 6px;
+  color: rgb(37 33 30 / 0.45);
+}
+.heart svg {
+  width: 16px;
+  height: 16px;
+  transition:
+    transform 300ms var(--ease-out),
+    color 300ms var(--ease-out);
+}
+.item[data-highlight] .heart {
+  color: var(--mahogany-glow);
+}
+.item[data-highlight] .heart svg {
+  width: 20px;
+  height: 20px;
+}
+.count {
+  font-size: 0.74rem;
+  color: var(--on-light-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (hover: hover) {
+  .item:hover .card {
+    transform: translate3d(0, -5px, 0) rotate(var(--tilt));
+    box-shadow: var(--shadow-lift);
+  }
+  /* The hovered card comes forward; the rest step back a little. */
+  .list:has(.item:hover) .item:not(:hover) .card {
+    opacity: 0.72;
+  }
+  .item:hover .heart {
+    color: var(--mahogany-glow);
+  }
+  .item:hover .heart svg {
+    animation: beat 650ms var(--ease-out);
+  }
+}
+
+/* Touch: a press gives the same tactile answer without hover. */
+@media (hover: none) {
+  .item:active .card {
+    transform: scale(0.985);
+  }
+}
+
+@keyframes beat {
+  30% {
+    transform: scale(1.28);
+  }
+  60% {
+    transform: scale(0.94);
+  }
+}
+
+@media (max-width: 1100px) {
+  .comments {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 860px) {
+  .comments {
+    order: 3;
+  }
+  .item {
+    width: 94%;
+  }
+}
