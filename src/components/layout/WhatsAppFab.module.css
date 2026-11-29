@@ -1,0 +1,50 @@
+.fab {
+  position: fixed;
+  z-index: 50;
+  right: 24px;
+  bottom: 24px;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--dusk);
+  color: var(--linen);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--linen) 30%, transparent),
+    var(--shadow-float);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+.fab:hover {
+  background: var(--dusk-hover);
+  transform: translateY(-3px);
+}
+.fab:active {
+  background: var(--dusk);
+  transform: translateY(0);
+}
+.fab:focus-visible {
+  /* Two-tone halo: linen ring reads on dark fields, dusk ring on light ones. */
+  /* Transparent outline survives forced-colors mode, where box-shadow is dropped. */
+  outline: 3px solid transparent;
+  outline-offset: 3px;
+  box-shadow:
+    0 0 0 3px var(--linen),
+    0 0 0 5px var(--dusk),
+    var(--shadow-float);
+}
+.fab svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 860px) {
+  .fab {
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
+  }
+}

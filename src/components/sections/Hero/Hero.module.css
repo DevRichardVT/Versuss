@@ -1,0 +1,254 @@
+.hero {
+  min-height: clamp(640px, 100svh, 940px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* The photo fades out just before the seam, so the seam blends clean field colour, never photo grey. (#000 stops in masks are alpha, not colour.) */
+.media {
+  position: absolute;
+  inset: 0;
+  /* Past the page container the photo steps in with the copy, so the rings never run behind the headline. */
+  left: max(0px, calc((100% - var(--max)) / 2));
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--seam) - var(--space-section) * 1.4), transparent calc(100% - var(--seam)));
+  mask-image: linear-gradient(to bottom, #000 calc(100% - var(--seam) - var(--space-section) * 1.4), transparent calc(100% - var(--seam)));
+}
+.img {
+  object-fit: cover;
+  object-position: left center;
+  animation: photoIn 1600ms var(--ease-out) both;
+}
+
+/* Same frame as the photo (rings baked in), so it fades in over the cover without a jump. */
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  opacity: 0;
+  transition: opacity 1400ms var(--ease-out);
+}
+.video[data-playing] {
+  opacity: 1;
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  /* Copy lines up with the page container on wide screens; the photo still bleeds full width. */
+  /* Top clears the open header; bottom keeps the copy above the seam. */
+  padding: calc(var(--header-h) + var(--space-2xl) + var(--space-2xs)) max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)))
+    calc(var(--seam) + var(--space-xl));
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-stack);
+  max-width: clamp(320px, 40vw, 720px);
+}
+
+.title {
+  max-width: 9.55em;
+  text-wrap: wrap;
+  font-size: var(--text-display);
+  font-weight: 300;
+  line-height: var(--lh-display);
+  letter-spacing: -0.032em;
+}
+.title strong {
+  font-weight: 700;
+}
+
+.lede {
+  max-width: 46ch;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--on-dark-muted);
+}
+
+/* The page's one load moment, staggered top to bottom. */
+.copy > * {
+  animation: copyIn 1100ms var(--ease-out) both;
+}
+.copy > :nth-child(2) {
+  animation-delay: 90ms;
+}
+.copy > :nth-child(3) {
+  animation-delay: 200ms;
+}
+@keyframes copyIn {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+@keyframes photoIn {
+  from {
+    opacity: 0.4;
+    transform: scale(1.04);
+  }
+}
+
+/* Corner crop marks frame the carbon area above the seam. */
+.mark {
+  position: absolute;
+  z-index: 4;
+  width: 22px;
+  height: 22px;
+  border: 0 solid color-mix(in oklab, var(--linen) 55%, transparent);
+}
+.tl,
+.tr {
+  top: 96px;
+}
+.bl,
+.br {
+  bottom: calc(var(--seam) + var(--space-m));
+}
+.tl,
+.bl {
+  left: 28px;
+  border-left-width: 1.5px;
+}
+.tr,
+.br {
+  right: 28px;
+  border-right-width: 1.5px;
+}
+.tl,
+.tr {
+  border-top-width: 1.5px;
+}
+.bl,
+.br {
+  border-bottom-width: 1.5px;
+}
+
+/* Viewfinder readout: top-left on the copy's left edge, clear of the rings that sit on the right. */
+.rec {
+  position: absolute;
+  z-index: 4;
+  top: 104px;
+  left: max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: color-mix(in oklab, var(--linen) 80%, transparent);
+  /* Keeps the readout legible over bright frames of the loop. */
+  text-shadow: 0 1px 8px color-mix(in oklab, var(--shade) 70%, transparent);
+}
+.recReadout {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+/* 44px hit area (::before) around a 24px visible disc. */
+.recToggle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--on-dark-edge);
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--shade) 35%, transparent);
+  color: var(--linen);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+.recToggle::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+}
+.recToggle:hover {
+  background: var(--scrim);
+}
+.recToggle:active {
+  background: var(--scrim-strong);
+}
+.recToggle svg {
+  width: 12px;
+  height: 12px;
+}
+.recTime {
+  margin-left: 10px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.14em;
+}
+.recDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mahogany-glow);
+  animation: blink 1.6s steps(2, jump-none) infinite;
+}
+.recDot[data-paused] {
+  animation: none;
+  opacity: 0.4;
+}
+@keyframes blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .media {
+    position: relative;
+    inset: auto;
+    height: clamp(360px, 92vw, 560px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  .img {
+    object-position: 76% center;
+  }
+  /* The mobile loop is framed for this box; keep ring 1 whole. */
+  .video {
+    object-position: left center;
+  }
+  .inner {
+    margin-top: -64px;
+    padding: 0 var(--gutter) calc(var(--seam) + var(--space-m));
+  }
+  .copy {
+    max-width: none;
+  }
+  .rec {
+    top: 92px;
+    left: auto;
+    right: 28px;
+  }
+  .tl,
+  .tr {
+    top: 84px;
+  }
+  .tl,
+  .bl {
+    left: 14px;
+  }
+  .tr,
+  .br {
+    right: 14px;
+  }
+  .bl,
+  .br {
+    bottom: calc(var(--seam) + var(--space-s));
+  }
+}

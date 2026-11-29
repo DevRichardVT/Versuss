@@ -1,0 +1,85 @@
+/* Layout and type shared by the content sections. Field colours live in globals.css ([data-field]). */
+
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--space-section);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: var(--space-split);
+  align-items: center;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-stack);
+  max-width: var(--col-copy);
+}
+
+.h2 {
+  font-size: var(--text-h2);
+  font-weight: 300;
+  line-height: var(--lh-h2);
+  letter-spacing: -0.03em;
+  margin-top: 2px;
+}
+.h2 strong {
+  font-weight: 700;
+}
+.h2Ink {
+  color: var(--mahogany-ink);
+}
+
+.initial {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.32em;
+  line-height: 0.7;
+  letter-spacing: 0;
+  margin-right: -0.04em;
+}
+
+.body {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  max-width: 58ch;
+  color: var(--on-light-muted);
+}
+.body strong {
+  font-weight: 700;
+  color: var(--on-light);
+}
+[data-field="dark"] .body {
+  color: var(--on-dark-muted);
+}
+[data-field="dark"] .body strong {
+  color: var(--on-dark);
+}
+
+/* Small carbon note with a leading dot (problem callout, profile note). */
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dusk-light);
+}
+
+@media (max-width: 1100px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .copy {
+    max-width: 640px;
+  }
+}
