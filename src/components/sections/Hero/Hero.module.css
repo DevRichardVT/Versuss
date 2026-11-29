@@ -1,0 +1,227 @@
+/* First viewport: the whole screen is a contact sheet; a linen slip with the question lies on its left half. */
+.hero {
+  /* Frame width: six frames across, capped so three strips always fit the viewport height. */
+  --fw: max(140px, min(calc(100vw / 6.15), calc((100svh - 330px) / 2)));
+  --lead: calc(var(--fw) * -0.35); /* every strip starts mid-frame, like a sheet cropped by the screen */
+  position: relative;
+  min-height: max(100svh, 620px);
+  padding-top: var(--header-h);
+  overflow: hidden;
+  display: grid;
+}
+
+.table {
+  display: grid;
+}
+
+.sheet {
+  height: 100%; /* the loupe's copy has no grid to stretch it, only an explicit box */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(12px, 1.4vw, 20px);
+  padding-block: clamp(16px, 2.2vh, 32px);
+  overflow: hidden;
+}
+
+.strip {
+  margin-left: var(--lead);
+}
+
+/* Film advance: each strip slides in from the right once, staggered, as if pulled across the table. */
+@media (prefers-reduced-motion: no-preference) {
+  .strip {
+    animation: advance 1000ms var(--ease-out) both;
+    animation-delay: calc(var(--s) * 90ms);
+  }
+}
+@keyframes advance {
+  from {
+    translate: calc(var(--fw) * 1.6) 0;
+    opacity: 0;
+  }
+}
+
+/* ---------- The circled frame ---------- */
+.pick {
+  z-index: 2;
+}
+.rings {
+  z-index: 2;
+  --sw: 3.4;
+}
+.rings > svg + svg {
+  --draw-delay: 1150ms;
+}
+
+.tag {
+  position: absolute;
+  z-index: 4;
+  left: 54%;
+  top: calc(100% + 4px);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px 6px 14px;
+  background: var(--linen);
+  box-shadow: var(--slip-shadow);
+  rotate: -4deg;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.tag :global(.hand) {
+  font-size: clamp(1.5rem, 1.2rem + 0.6vw, 1.9rem);
+  color: var(--pencil-red-ink);
+}
+.tick {
+  width: 30px;
+  height: 24px;
+  --sw: 5;
+  --draw-delay: 1750ms;
+}
+.tick path {
+  stroke: var(--pencil-red-ink);
+}
+
+.second {
+  z-index: 1;
+}
+.single {
+  position: absolute;
+  inset: -14% -16%;
+  width: 132%;
+  height: 128%;
+  --sw: 3;
+  --draw-delay: 1500ms;
+}
+
+/* ---------- The slip ---------- */
+.slip {
+  position: absolute;
+  --pencil-red: var(--pencil-red-ink);
+  --pencil-blue: var(--dusk);
+  --pencil-red-light: var(--pencil-red-ink);
+  z-index: 7;
+  top: 50%;
+  left: calc(var(--lead) + var(--fw) + 12px);
+  width: clamp(460px, calc(var(--fw) * 2.75), 660px);
+  padding: clamp(28px, 2.8vw, 46px) clamp(28px, 3vw, 50px) clamp(30px, 3vw, 48px);
+  background: var(--linen);
+  color: var(--ink);
+  box-shadow: var(--slip-shadow);
+  translate: 0 calc(-50% + var(--header-h) / 2);
+  rotate: -1.2deg;
+}
+
+.title {
+  font-size: clamp(2.1rem, 0.9rem + 2.6vw, 3.7rem);
+  line-height: var(--lh-display);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+}
+.title strong {
+  font-weight: 800;
+}
+.word {
+  position: relative;
+  display: inline-block;
+}
+.under {
+  position: absolute;
+  left: -3%;
+  bottom: -0.1em;
+  width: 106%;
+  height: 0.28em;
+  --sw: 4;
+  --draw-delay: 350ms;
+}
+.under path {
+  stroke: var(--pencil-red-ink);
+}
+
+.lede {
+  margin-top: var(--space-s);
+  max-width: 46ch;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+.slip > a {
+  margin-top: var(--space-m);
+}
+
+/* ---------- Tablet: the circled frame moves one cell right so the slip never covers it ---------- */
+@media (max-width: 1100px) and (min-width: 761px) {
+  .strip:nth-child(2) {
+    margin-left: calc(var(--lead) + var(--fw) + var(--gap));
+  }
+  .slip {
+    width: clamp(420px, calc(var(--fw) * 3), 520px);
+  }
+  .tag {
+    left: auto;
+    right: -6px;
+  }
+}
+
+/* ---------- Phone: strip, slip, strip — a column, not a squeezed sheet ----------
+   The table and sheet dissolve (display: contents) so the slip can sit between two strips in flow. */
+@media (max-width: 760px) {
+  .hero {
+    --fw: clamp(140px, 44vw, 220px);
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding-top: var(--header-h);
+    padding-bottom: 60px;
+  }
+  .table,
+  .sheet {
+    display: contents;
+  }
+  /* Each strip is exactly screen-wide and clips sideways; its frames slide by --shift inside it.
+     Strip one shows its middle frames; strip two centres the circled frame; strip three steps aside. */
+  .strip {
+    width: 100%;
+    margin: 0;
+    overflow-x: clip;
+  }
+  .strip > * {
+    translate: var(--shift) 0;
+  }
+  .strip::before,
+  .strip::after {
+    background-position-x: var(--shift);
+  }
+  .strip:nth-child(1) {
+    order: 1;
+    margin-top: 10px;
+    --shift: calc(var(--fw) * -1.7);
+  }
+  .slip {
+    order: 2;
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    margin: -14px var(--gutter) 0;
+    translate: none;
+    rotate: -0.8deg;
+    padding: 24px 22px 26px;
+  }
+  .strip:nth-child(2) {
+    order: 3;
+    margin-top: 16px;
+    --shift: calc((100vw - var(--fw)) / 2 - 4 * (var(--fw) + var(--gap)));
+  }
+  .strip:nth-child(3) {
+    display: none;
+  }
+  .lede {
+    font-size: 1rem;
+  }
+  .tag {
+    left: auto;
+    right: -10px;
+  }
+}

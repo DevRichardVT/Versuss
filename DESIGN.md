@@ -1,421 +1,274 @@
 ---
 name: Versuss
-description: Digital presence management shown through real work, in alternating Carbon and Linen fields with solid circles.
+description: Digital presence management shown as an editing table, a contact sheet of real work with the frames worth showing circled in grease pencil.
 colors:
-  carbon-black: "#25211e"
-  carbon-hero: "#2e2c2a"
-  carbon-raised: "#302b27"
+  film-base: "#141210"
+  rebate: "#0b0a09"
+  frame-dark: "#1b1815"
+  fog-hi: "#2a2420"
+  fog-lo: "#1a1613"
+  edge-amber: "#c99a45"
   linen: "#ebe4dc"
-  linen-deep: "#e2d9cf"
-  linen-card: "#f4efe9"
+  paper-bright: "#f5f0ea"
+  paper-edge: "#d9cfc3"
+  carbon: "#25211e"
+  carbon-lift: "#3a342f"
+  ink-muted: "#5a514a"
   dusk-blue: "#48578e"
-  dusk-hover: "#55669f"
-  dusk-light: "#8e9bd0"
-  dusk-wash: "#e2e3ee"
   rich-mahogany: "#301015"
-  mahogany-ink: "#4a1a21"
-  mahogany-glow: "#a5404d"
-  mock-screen: "#fbf8f5"
-  mock-ring: "#d4ccc3"
-  mock-bezel-black: "#000000"
-  instagram-glyph-magenta: "#c13584"
+  pencil-red: "#c23b44"
+  pencil-red-light: "#e0666d"
+  pencil-red-ink: "#a3202a"
+  pencil-blue: "#7486cc"
+  shadow-deep: "#050403"
 typography:
   display:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.5rem, 4vw, 4.4rem)"
+    fontSize: "clamp(2.1rem, 0.9rem + 2.6vw, 3.7rem)"
     fontWeight: 300
-    lineHeight: 1.04
-    letterSpacing: "-0.032em"
+    lineHeight: 1.03
+    letterSpacing: "-0.025em"
   headline:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.1rem, 3.5vw, 3.9rem)"
+    fontSize: "clamp(1.95rem, 1.3rem + 2.3vw, 3.6rem)"
     fontWeight: 300
     lineHeight: 1.06
-    letterSpacing: "-0.03em"
+    letterSpacing: "-0.022em"
   title:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(1.2rem, 1.6vw, 1.45rem)"
-    fontWeight: 700
+    fontSize: "clamp(1.2rem, 1.02rem + 0.7vw, 1.6rem)"
+    fontWeight: 300
     lineHeight: 1.2
-    letterSpacing: "-0.01em"
   body:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.03rem"
+    fontSize: "1.0625rem"
     fontWeight: 400
-    lineHeight: 1.68
-  label:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.68rem"
-    fontWeight: 600
-    letterSpacing: "0.2em"
-  initial:
-    fontFamily: "Libre Caslon Display, Georgia, serif"
-    fontSize: "1.32em"
-    fontWeight: 400
-    lineHeight: 0.7
-  micro:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.6rem"
-    fontWeight: 700
-  micro-md:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.62rem"
-    fontWeight: 700
-  micro-lg:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.64rem"
-    fontWeight: 700
-  caption-xs:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.66rem"
-    fontWeight: 400
-  tag:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.72rem"
-    fontWeight: 600
-  caption-sm:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.76rem"
-    fontWeight: 500
-  caption-md:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.78rem"
-    fontWeight: 700
-  caption:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.8rem"
-    fontWeight: 600
-  caption-lg:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.82rem"
-    fontWeight: 400
+    lineHeight: 1.62
   small:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.84rem"
-    fontWeight: 400
-  small-md:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.85rem"
-    fontWeight: 400
-  nav:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.9rem"
-    fontWeight: 600
-  small-lg:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.92rem"
-    fontWeight: 700
-  lede-sm:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
     fontSize: "0.95rem"
-    fontWeight: 700
-  lede-md:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.97rem"
-    fontWeight: 400
-  step-title-sm:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.98rem"
-    fontWeight: 700
-  cta-large:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.12rem"
-    fontWeight: 700
-  title-active:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.15rem"
-    fontWeight: 700
-  bubble-max:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.3rem"
-    fontWeight: 700
-  step-title-max:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.35rem"
-    fontWeight: 700
-  closing-min:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "2.2rem"
-    fontWeight: 300
-  closing-max:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "3.7rem"
-    fontWeight: 300
-  mock-label:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.6rem, 1.7cqi, 0.72rem)"
-    fontWeight: 700
-  mock-caption:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.72rem, 2cqi, 0.82rem)"
-    fontWeight: 400
-  mock-journey:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.78rem, 2.3cqi, 0.92rem)"
-    fontWeight: 700
-  mock-hub:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.66rem, 2.1cqi, 0.8rem)"
-    fontWeight: 400
-  mock-stepnum:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.62rem, 1.9cqi, 0.76rem)"
-    fontWeight: 600
-  mock-steptitle:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.98rem, 3.3cqi, 1.35rem)"
-    fontWeight: 700
-  mock-steptext:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.66rem, 2cqi, 0.8rem)"
-    fontWeight: 400
-  mock-bubble:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.95rem, 5cqi, 1.3rem)"
-    fontWeight: 700
-  mock-bubble-label:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(0.62rem, 2.8cqi, 0.76rem)"
     fontWeight: 500
-  video-title:
+    lineHeight: 1.5
+  edge-print:
     fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(1.05rem, 1.5vw, 1.3rem)"
+    fontSize: "10.5px"
     fontWeight: 700
-  closing-title:
-    fontFamily: "Figtree, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.2rem, 4vw, 4.2rem)"
-    fontWeight: 300
+    lineHeight: 1
+    letterSpacing: "0.12em"
+    fontFeature: "\"tnum\""
+  hand:
+    fontFamily: "Covered By Your Grace, Segoe Print, cursive"
+    fontSize: "clamp(1.55rem, 1.25rem + 0.9vw, 2.15rem)"
+    fontWeight: 400
+    lineHeight: 1.05
+    letterSpacing: "0.01em"
 rounded:
+  none: "0px"
   pill: "999px"
-  card: "22px"
-  note: "16px"
-  phone-screen: "28px"
-  video-card: "26px"
-  circle: "50%"
-  mock-phone: "6cqi"
-  mock-screen: "5cqi"
-  mock-battery: "0.5cqi"
-  mock-stat: "0.6cqi"
+  disc: "50%"
 spacing:
-  gutter: "clamp(20px, 5vw, 80px)"
-  max-width: "1360px (1520px from 1680px wide)"
-  section-y: "clamp(88px, 9vw, 136px)"
-  seam: "clamp(64px, 7vw, 112px)"
-  header-h: "68px"
-  copy-gap: "22px"
+  xs: "12px"
+  s: "16px"
+  m: "24px"
+  l: "40px"
+  xl: "64px"
+  section: "clamp(80px, 8vw, 128px)"
+  gutter: "clamp(16px, 4.6vw, 72px)"
+  col-gap: "clamp(20px, 2.4vw, 36px)"
+  perf: "26px"
+  pitch: "208px"
 components:
-  cta-linen:
+  button-primary:
+    backgroundColor: "{colors.carbon}"
+    textColor: "{colors.linen}"
+    rounded: "{rounded.pill}"
+    padding: "0 22px 0 28px"
+    height: "54px"
+  button-primary-hover:
+    backgroundColor: "{colors.carbon-lift}"
+  button-paper:
     backgroundColor: "{colors.linen}"
-    textColor: "{colors.carbon-black}"
+    textColor: "{colors.carbon}"
     rounded: "{rounded.pill}"
-    padding: "8px 8px 8px 28px"
-    height: "58px"
-  cta-dark:
-    backgroundColor: "{colors.carbon-black}"
-    textColor: "{colors.linen}"
-    rounded: "{rounded.pill}"
-    padding: "8px 8px 8px 28px"
-    height: "58px"
-  cta-disc:
-    backgroundColor: "{colors.dusk-blue}"
-    textColor: "{colors.linen}"
-    rounded: "{rounded.circle}"
-    size: "42px"
-  nav-cta:
-    backgroundColor: "{colors.dusk-blue}"
+    padding: "0 22px 0 28px"
+    height: "54px"
+  button-paper-hover:
+    backgroundColor: "{colors.paper-bright}"
+  button-small:
+    backgroundColor: "{colors.carbon}"
     textColor: "{colors.linen}"
     rounded: "{rounded.pill}"
-    padding: "11px 22px"
-  nav-cta-hover:
-    backgroundColor: "{colors.dusk-hover}"
-  callout:
-    backgroundColor: "{colors.carbon-black}"
-    textColor: "{colors.linen}"
-    rounded: "{rounded.card}"
-    padding: "18px 26px"
-  calendar-card:
-    backgroundColor: "{colors.linen-card}"
-    textColor: "{colors.carbon-black}"
-    rounded: "{rounded.card}"
-    padding: "20px"
-  benefit-pill:
-    backgroundColor: "{colors.carbon-raised}"
-    textColor: "{colors.linen}"
-    rounded: "{rounded.pill}"
-    padding: "8px 18px 8px 8px"
-  footer:
-    backgroundColor: "{colors.carbon-black}"
-    textColor: "{colors.linen}"
-    padding: "44px 20px"
+    padding: "0 14px 0 20px"
+    height: "42px"
+  slip:
+    backgroundColor: "{colors.linen}"
+    textColor: "{colors.carbon}"
+    rounded: "{rounded.none}"
+    padding: "clamp(26px, 3.2vw, 52px)"
+  calendar-sheet:
+    backgroundColor: "{colors.paper-bright}"
+    textColor: "{colors.carbon}"
+    rounded: "{rounded.none}"
+    padding: "clamp(24px, 3vw, 44px)"
+  film-frame:
+    backgroundColor: "{colors.frame-dark}"
+    rounded: "{rounded.none}"
   header-compact:
-    backgroundColor: "{colors.carbon-black}"
+    backgroundColor: "{colors.rebate}"
     textColor: "{colors.linen}"
-    padding: "13px 20px"
-    height: "{spacing.header-h}"
-  comment-card:
-    backgroundColor: "{colors.linen-card}"
-    textColor: "{colors.carbon-black}"
-    rounded: "{rounded.card}"
-    padding: "14px 16px 12px 14px"
-  comment-card-highlight:
-    backgroundColor: "{colors.dusk-wash}"
-    textColor: "{colors.carbon-black}"
-    rounded: "{rounded.card}"
-    padding: "14px 16px 12px 14px"
-  footer-credit:
-    textColor: "{colors.linen}"
-    typography: "{typography.tag}"
+    height: "64px"
   whatsapp-fab:
-    backgroundColor: "{colors.dusk-blue}"
-    textColor: "{colors.linen}"
-    rounded: "{rounded.circle}"
-    size: "60px"
+    backgroundColor: "{colors.linen}"
+    textColor: "{colors.carbon}"
+    rounded: "{rounded.disc}"
+    size: "58px"
 ---
 
 # Design System: Versuss
 
 ## Overview
 
-**Creative North Star: "The Two-Ring Studio"**
+**Creative North Star: "Folha de contato"**
 
-Versuss is a Brazilian Portuguese landing page for a digital presence management company. The page proves craft by playing the client's real work in frame instead of claiming it. Full-width fields alternate between Carbon Black and Linen. Dusk Blue and Rich Mahogany never fill a field. They appear only as solid circles, such as step bubbles, number discs, calendar days and the CTA arrow disc. The brand's two-ring symbol is the recurring device. Hero rings frame the photograph, a dotted ring diagram orbits the four process steps, and faint rings sit behind the closing call to action.
+The page is a photographic contact sheet laid on an editing table. The ground is near-black film base with a faint static grain; 35mm strips with sprocket holes and amber edge print run across it, carrying real stills from client work, desaturated to sepia. Copy never sits directly on the film: it lives on linen paper slips laid over the sheet, each turned a fraction of a degree by hand and lifted by a soft drop. The only saturated colour in the system is grease pencil: mahogany-red and dusk-blue loops, ticks, strikes, arrows and short handwritten notes that mark what deserves to be shown.
 
-The mood is calm, confident and tactile: warm neutrals, sepia-toned photography, static film grain on dark fields, and phone frames holding real video. Light headline weights carry the voice, with one bold phrase per headline. Density is generous, with large section padding and few elements per field. Every action leads to one place, the WhatsApp diagnosis.
+Everything sits on the sheet's register: a 12-column grid with a frame row of eight perforations, drawn as a hairline guide on wide screens and bounded by perforated rails whose amber numerals keep a single running frame count from hero to close. Density is calm and editorial; the motion is physical (strips advance in, slips settle, pencil draws itself on), never decorative.
+
+The brand symbol, two overlapping rings, appears only as two hand-drawn loops (a mahogany ring and a dusk ring shifted right), never as solid circles or a CSS shape.
 
 **Key Characteristics:**
-- Alternating Carbon and Linen fields. Accent colors live only in solid circles and small pills.
-- Circle and pill geometry throughout. Rectangles are rare and always softly rounded.
-- Light-weight headlines (300) with one bold (700) phrase.
-- Soft, long, low-opacity shadows. No hard offsets.
-- Sepia monochrome photography and real video inside phone frames.
-- Fields meet through a soft eased seam, never a hard line, and photographs feather into the field.
-- One load moment (hero stagger), a staggered scroll reveal and a slow parallax drift on photos and rings. Everything else is state feedback.
+- Film-base dark ground with baked grain; sepia stills in 3:2 frames on perforated strips.
+- Linen slips carry all set copy; slightly rotated, softly shadowed, square-cornered.
+- Grease pencil (SVG paths, roughened by a shared filter) is the one saturated voice.
+- Figtree light (300) for headings with one heavy (800) phrase; a marker hand only for pencil notes.
+- Amber edge print as a running frame count on rails and strips.
 
 ## Colors
 
-A client-defined four-color brand palette (Carbon Black, Linen, Dusk Blue, Rich Mahogany) plus derived tints. Neutrals dominate; the accents are sparing and shaped as circles.
+A near-monochrome warm darkroom palette (film, rebate, linen, carbon) with two grease-pencil hues and one amber print colour as the only chroma.
 
 ### Primary
-- **Carbon Black** (`carbon-black`): dark fields, primary text on Linen, dark CTA, callouts, footer, and the "after" disc. The solid, authoritative base. The hero field uses its sibling **Hero Carbon** (`carbon-hero`) to match the dark ground baked into the hero photo. **Raised Carbon** (`carbon-raised`) lifts cards and pills off a Carbon field.
-- **Linen** (`linen`): the light field, text on dark, and the primary CTA pill. Warm and clear. **Deep Linen** (`linen-deep`) is the scrollbar track. **Linen Card** (`linen-card`) is the calendar card and the lighter hover state of the linen CTA.
+- **Grease-Pencil Mahogany Red** (pencil-red on film, pencil-red-ink on linen, pencil-red-light for handwriting on film): rings, ticks, strikes, underlines and handwritten notes. The brand's Rich Mahogany translated into a wax pencil that stays visible on both film and paper. Also the text-selection colour.
 
 ### Secondary
-- **Dusk Blue** (`dusk-blue`): the action color. CTA arrow disc, header CTA pill, floating WhatsApp button, focus rings on light fields, text selection, the "publication" calendar day. Hover shifts to `dusk-hover`. On dark fields, small markers and focus rings use `dusk-light`. **Dusk Wash** (`dusk-wash`) is a pale card tint for the one author-liked comment; it is a surface, never a field.
+- **Grease-Pencil Dusk** (pencil-blue on film; the brand dusk-blue on linen): the second ring of the double-ring symbol, act numerals in the method programme, the focus outline everywhere.
 
 ### Tertiary
-- **Rich Mahogany** (`rich-mahogany`): intensity. Solid circles only: step bubble, number badges, the "recording" calendar day, the profile speck. `mahogany-ink` is the headline ink for bold and initial letters on Linen. `mahogany-glow` is a lifted mahogany for the blinking dot on Carbon.
+- **Edge-Print Amber** (edge-amber): frame numbers, the "VERSUSS 400" maker print and frame arrows on rails and strips. Never body copy, never a fill.
 
 ### Neutral
-- Muted text is Carbon at 0.78 opacity on Linen and Linen at 0.74 opacity on Carbon. Hairlines are Carbon at 0.16 on Linen and Linen at 0.22 on Carbon.
-
-### Device Mockup Palette (sanctioned exception)
-Inside phone and profile mockups the page uses colors that are not brand colors: a warm off-white phone screen (`mock-screen`), a stone ring for highlight avatars (`mock-ring`), a pure black bezel stop (`mock-bezel-black`), and a third-party Instagram magenta (`instagram-glyph-magenta`) for the story-ring gradient glyph. These depict a real phone and a real third-party product, so they are allowed only inside mockups and never in page chrome, text or buttons.
+- **Film Base** (film-base): the page ground, carrying the static grain.
+- **Rebate** (rebate): strip and rail bodies, the compact header band, scrollbar track.
+- **Unexposed Frame** (frame-dark, fog-hi, fog-lo): behind stills before they paint; the fogged empty frame with a faint amber light leak.
+- **Linen** (linen): every slip, the paper-tone pill, the FAB disc, the loupe's ring.
+- **Bright Paper** (paper-bright): the calendar sheet and the paper pill's hover, a whiter sheet among the linen.
+- **Carbon** (carbon): ink on paper and the primary pill; carbon-lift is its hover.
+- **Muted Ink** (ink-muted): secondary text on linen (6.1:1).
+- **Rich Mahogany** (rich-mahogany): brand core colour, held in the palette; on screen it is expressed through the pencil reds.
 
 ### Named Rules
-**The Circles-Only Accent Rule.** Dusk Blue and Rich Mahogany are never full-width fields or section backgrounds. They appear as solid circles or small pills. Fields are Carbon or Linen.
+**The Only-Pencil-Is-Saturated Rule.** Grease pencil is the only warm saturated colour on the page. Photography is sepia-desaturated (sepia 0.5, saturate 0.55) so the pencil reads as the editor's mark.
 
-**The One Action Rule.** Dusk Blue means "act". Reserve it for CTAs, focus and the floating WhatsApp button, plus the data circles that share the palette.
+**The Paper-Remaps-Pencil Rule.** On linen or bright paper, red pencil switches to pencil-red-ink and blue pencil to dusk-blue; on the carbon pill the arrow keeps pencil-red-light. Pencil on film uses pencil-red, pencil-red-light and pencil-blue. Each surface sets these remaps once; components inherit them.
 
 ## Typography
 
-**Display and Body Font:** Figtree (with ui-sans-serif, system-ui, sans-serif)
-**Initial Font:** Libre Caslon Display (with Georgia, serif), used only for a single enlarged opening letter of some headlines.
+**Display Font:** Figtree (with ui-sans-serif, system-ui)
+**Body Font:** Figtree
+**Hand Font:** Covered By Your Grace (with Segoe Print, cursive)
 
-**Character:** Clean geometric sans at light weights for large type, bold for emphasis, and one serif capital as a signature flourish. The wordmark is a supplied logo file and is never retyped.
+**Character:** A light, open sans set like a printed caption, interrupted by one heavy phrase and by a hurried marker hand that belongs to the person editing the sheet.
 
 ### Hierarchy
-- **Display** (300, clamp 2.5rem to 4.4rem, 1.04, -0.032em): hero headline only. A bold (700) phrase carries emphasis.
-- **Headline** (300, clamp 2.1rem to 3.9rem, 1.06, -0.03em): section titles. Closing title is slightly larger (up to 4.2rem). One bold phrase per title.
-- **Title** (700, 1.2rem to 1.45rem, -0.01em): carousel caption titles; step titles run 700 at 0.98 to 1.35rem.
-- **Body** (400, 1.03rem, 1.68): paragraphs, capped at 58ch, with strong text in full Carbon.
-- **Small and caption steps** (400 to 700, 0.6rem to 0.97rem): captions, nav links (0.9rem, 600), calendar text, footer copy (0.85rem), carousel counter (0.8rem) and captions (0.95rem), benefit rows (0.84rem). Large CTA text is 1.12rem; the active carousel title is 1.15rem; the video-card title is clamp(1.05rem, 1.5vw, 1.3rem); the closing title is clamp(2.2rem, 4vw, 4.2rem).
-- **Mockup fluid scale** (container-query clamps, `mock-*` tokens): text inside the phone, journey, orbit and bubble mockups scales with the mockup's own width (`cqi`) between a rem floor and ceiling, for example clamp(0.6rem, 1.7cqi, 0.72rem) for badges and clamp(0.98rem, 3.3cqi, 1.35rem) for step titles. Use these only inside mockups.
-- **Label** (600, 0.62 to 0.72rem, 0.14 to 0.22em tracking, uppercase): tags, badges, calendar labels, counters. Small and used sparingly.
-- **Initial** (Caslon 400, 1.32em, line-height 0.7): the opening letter of a headline, in `mahogany-ink` on Linen.
+- **Display** (300, clamp 2.1rem to 3.7rem, 1.03, -0.025em): the hero question on its slip; one phrase in 800 with a pencil underline.
+- **Headline** (300, clamp 1.95rem to 3.6rem, 1.06, -0.022em): section titles on slips; one phrase in 800. Act titles in the programme run larger (up to 3.9rem, line-height 1).
+- **Title** (300 on film, 800 on the calendar sheet, clamp 1.2rem to 1.6rem): small heads such as the comments label and the calendar title.
+- **Body** (400, 1.0625rem, 1.62): slip copy in muted ink, max 62ch; strong runs go to 700 in full ink.
+- **Small** (0.95rem): nav links (500), legends and comment meta.
+- **Edge print** (700, 10.5px, 0.12em tracking, tabular numerals; 0.32em for the maker print): amber, on rails and strips only.
+- **Hand** (400, clamp 1.55rem to 2.15rem, never under 24px): pencil notes only.
 
 ### Named Rules
-**The Light-Plus-One-Bold Rule.** Large type is light (300); one phrase per headline is bold (700). Never set a whole headline bold.
+**The One-Bold-Phrase Rule.** Headings are set at 300; exactly one phrase per heading goes to 800. Never a whole heading in bold.
 
-**The Single Serif Rule.** The serif face appears only as one opening initial per headline. It is never body, label or UI text.
+**The Hand-Is-Pencil Rule.** The marker face is only ever a pencil note on or beside a mark. It never sets headings, body, labels or buttons, and never drops below 24px.
 
 ## Layout
 
-Content sits in a 1360px maximum container (1520px from 1680px wide; the header, hero copy and AUDIOVISUAL word follow the same edge) with a fluid gutter (20px to 80px). Sections use 88px to 136px vertical padding and alternate Linen and Carbon. The signature layout is a two-column split (about 0.92fr / 1.08fr, gap 40px to 96px) with copy left and a circle-based visual right. The hero is a full-bleed Carbon field, at least 640px and up to 100svh (940px max), with copy in the left 40% and the photo bleeding right inside the rings. Corner crop marks frame the hero.
+The page is one continuous sheet. Below the hero, every section shares the film ground; sections pad by clamp(80px, 8vw, 128px), and the seam between two adjacent sections drops to 55% of that. Content sits in a container of min(100% - 2 x gutter, 1320px) with a fluid gutter of clamp(16px, 4.6vw, 72px).
 
-Responsive behavior: at 960px, splits collapse to one column and visuals center. At 860px the hero stacks (photo above, copy overlapping its faded bottom edge) and the audiovisual grid goes single column (two columns, bubbles beside the lens, between 620px and 860px). At 640px the orbit diagram becomes a vertical sequence of numbered circles joined by a dashed line (tablets keep the ring) and the calendar overlaps the video card. At 560px nav links hide and only the Dusk CTA remains. Visuals scale with container query units (`cqi`) so circle compositions keep their proportions. A floating WhatsApp button stays fixed bottom-right at every size.
+The register is a 12-column grid (column gap clamp(20px, 2.4vw, 36px)) with a frame row of eight perforations (perf 26px, 20px under 860px; pitch = 8 perfs). Section compositions place copy slips on columns 1-5 and the working object (programme, calendar) on 7-12; comment slips span four columns and the second row steps one column in, vertical steps in quarters of a frame row. On wide screens a hairline register (linen at 5.5%) marks every column start and frame row, and perforated rails (26-38px) frame the container with amber running frame numbers. Under 860px the rails shrink to 11px and the register and numerals hide (the count still runs).
 
-### Field Seam
-Where a Carbon field meets a Linen one, each side eases halfway toward the other across `--seam` (clamp(64px, 7vw, 112px)), with a sine curve (50%, 31%, 15%, 4%, 0% of the neighbour, mixed in oklab). The full passage is twice the seam, sits inside section padding, and never under text. Sections declare `data-field="light|dark|hero"`; `globals.css` reads neighbours from DOM order, so a section never names what sits next to it. Same-colour neighbours (Audiovisual to Case) get no ramp. Content that must clear the seam (hero copy, the AUDIOVISUAL word, the footer) pads by `var(--seam)`.
+The hero is full-bleed: three strips of six frames, each starting mid-frame, frame width sized so three strips fit the viewport; the slip lies over the left half. On phones (760px and under) the hero becomes a column: strip, slip, strip, each strip clipped to the screen and shifted to centre its key frame.
 
-### Sticky header
-The header is fixed. Over the hero it is open (28px padding, no backdrop). After 24px of scroll it compacts in 450ms: 13px padding, the logo scales to 0.82, and a Carbon 0.78 backdrop with 16px blur, a Linen 0.1 hairline and a soft shadow fades in, so the Linen links read over both fields. `scroll-padding-top: var(--header-h)` keeps anchor targets clear of it.
-
-The AUDIOVISUAL word is sized in container units (8.4cqi, 14cqi below 860px) on the section, so it always fits the field whatever the scrollbar does.
+Breakpoints are literal in media queries: 1100 (laptop), 960 (grid collapses to one column), 860 (tablet), 760 (hero column), 600 (phone), 380 (small phone).
 
 ## Elevation & Depth
 
-Hybrid: tonal layering from alternating fields, plus soft, long, low-offset shadows on floating pieces (CTAs, callouts, step bubbles, phone frames, calendar). Film grain (static fractal noise at 0.12 opacity, overlay blend) adds texture to dark fields.
+Depth is physical: paper lying on film. Slips, tags and the calendar sheet carry one soft two-part drop; strips sit a little above the table with their own long shadow; nothing uses hard offsets, glows or blur.
 
 ### Shadow Vocabulary
-- **Soft** (`box-shadow: 0 18px 40px -18px rgb(20 14 10 / 0.45)`): resting CTAs, callouts, pills, discs.
-- **Lift** (`box-shadow: 0 30px 60px -24px rgb(20 14 10 / 0.55)`): hovered CTAs, phone frames, video card, calendar.
-- **Bubble** (`box-shadow: 0 30px 50px -30px rgb(0 0 0 / 0.7)`): large circular step and bubble discs.
+- **Slip drop** (`0 1px 1px shadow-deep 40%, 0 26px 44px -22px shadow-deep 85%`): every paper slip, tag and the calendar sheet.
+- **Strip lift** (`inset 0 1px 0 linen 6%, 0 22px 36px -20px shadow-deep`): film strips on the table.
+- **Pill drop** (`0 14px 24px -14px shadow-deep`): the default and large pill; the small pill is flat.
+- **Disc drop** (`0 16px 28px -12px shadow-deep`, `0 8px 16px -8px` for the play badge): the FAB and badges.
+- **Loupe** (`0 0 0 2px linen 82%, 0 0 0 7px rebate 70%, 0 28px 44px -16px shadow-deep`): the magnifier glass.
 
 ### Named Rules
-**The Soft-Shadow Rule.** Shadows are tinted warm-black, offset only vertically, and heavily negative-spread. No hard offset or colored shadows.
+**The Hand-Placed Rule.** Paper is turned, never straight: slips rotate between -1.2deg and 0.6deg, small tags and notes up to 3-6deg. Film and frames are never rotated.
 
 ## Shapes
 
-Circles and pills define the form language, echoing the two-ring symbol. Buttons, tags and benefit rows are full pills (999px). Badges, discs, step bubbles and calendar days are true circles (50%). Cards and callouts use 16px to 26px corners. Inside device mockups, radii are container-relative (`cqi`): 6cqi for the phone body, 5cqi for its screen, 0.5cqi and 0.6cqi for tiny battery and stat bars, so the mockup keeps its proportions at any size. Phone frames use a radius proportional to their width (15% outer, 12% screen). Dotted and hairline rings (1px Linen at low opacity) decorate fields. Corner crop marks (22px, 1.5px stroke) frame the hero. Photographs are not boxed by cards: they meet the field through feathered mask edges (hero bottom, the audiovisual shoot photo, the lens cut-out), so no photo ends in a dry straight cut.
+Paper and film are square-cornered (0 radius): slips, sheets, frames and strips. Round forms are reserved for things that are round in the room: pills for actions (999px), discs for the FAB, play badge and avatars (50%), the loupe glass. Perforations are small rounded rectangles in a repeating SVG. Pencil marks are open hand-drawn paths with round caps and joins, a slight spiral and an overshoot where the loop closes; two rings are never identical (each shape ships two hands).
 
 ## Components
 
-### Buttons (CTA pill)
-- **Shape:** full pill (999px), 58px minimum height, large variant 72px.
-- **Primary (linen):** Linen on Carbon fields, Carbon text, bold 1rem, with a Dusk Blue arrow disc (42px) set into the right padding. Dark variant on Linen fields inverts to Carbon with Linen text.
-- **Hover / Focus:** lifts 2px, shadow moves from Soft to Lift, the disc slides 4px right. Focus ring is 2px Dusk (Dusk Light on dark fields) with 3px offset.
-- **Header CTA:** Dusk Blue pill, Linen 600 text, hover to Dusk Hover.
+### Buttons
+Tactile pills that feel like a carbon or linen tab on the table.
+- **Shape:** full pill (999px).
+- **Primary (ink):** carbon with linen text, 700 weight, 54px tall; trailing hand-drawn pencil arrow in pencil-red-light.
+- **Paper tone:** linen with carbon text; its arrow takes dusk-blue.
+- **Sizes:** small 42px (flat, used in the header), large 64px (closing).
+- **Hover / Focus:** background lifts (carbon-lift or paper-bright), the arrow slides 4px, and a pencil loop draws itself around the pill (520ms pencil ease). Focus-visible draws the same loop plus the dusk outline. Active presses down 1px.
 
-### Callout and note
-- Carbon card (22px radius, 16px for small notes), Linen-muted text, strong text in full Linen, a small Dusk Light dot leading.
+### Cards / Containers (Slips)
+- **Corner Style:** square.
+- **Background:** linen; the calendar sheet uses bright paper.
+- **Shadow Strategy:** slip drop.
+- **Rotation:** -1.2deg to 0.6deg.
+- **Internal Padding:** clamp(26px, 3.2vw, 52px); comment slips 24px 22px 18px.
+- Each slip remaps the pencil to its on-paper inks.
 
-### Tags and benefit pills
-- Tags: transparent pill with a Linen 0.22 hairline, uppercase label type, a small colored dot.
-- Benefits: Raised Carbon pills with a hairline and a circular icon holder (38px) on the left.
+### Navigation
+Fixed 64px bar, transparent at rest over the hero; once scrolled it becomes a rebate band whose lower edge is a 9px perforated rail. Wordmark left (118-160px); text links in Figtree 500 at 0.95rem, linen, with a pencil underline drawn on hover or focus; the small ink pill on the right. Text links hide at 600px; at 380px the pill drops its arrow.
 
-### Ring-step diagram (signature)
-- Four solid circles on a dotted ring around a hub holding the logo mark. Circle fills are Dusk, Linen, Mahogany and Raised Carbon (with a Linen hairline). On narrow screens the circles become number discs in a vertical list.
+### Film Strip (signature)
+A rebate band with top and bottom perforation rails, 3:2 frames in sepia, amber edge print below each frame (running frame number, frame arrow) and the "VERSUSS 400" maker print on the top rail. Blank frames are fogged base with a faint amber light leak. In the hero, strips advance in from the right once, staggered 90ms.
 
-### Calendar card (signature)
-- Linen Card surface, 22px radius, seven-column grid of 28px day circles. Event days fill with Mahogany (recording), Dusk (publication) or Carbon (meeting), with a legend of matching dots.
+### Grease-Pencil Marks (signature)
+Ring (frame, round, pill shapes, two hands each), DoubleRing (the brand symbol: red loop plus dusk loop shifted 11%/3%), Check, Cross, arrows, underlines and strikes. All are SVG paths with pathLength 1 and a shared roughening filter. At rest they are drawn; motion only draws them in (900-1000ms, pencil ease, staggered 80ms), so reduced motion and no-JS show every mark.
 
-### Phone frame and video carousel (signature)
-- Dark gradient bezel with an inner 1.5px hairline and a small island, real video inside. Side phones desaturate and scale down; the active one plays. Round Linen play button (64px), round mute button, 48px outline circular previous and next buttons, and pill-to-dot indicators.
+### Frame Video and Loupe
+Circled frames play their video in place behind a linen play badge (40px disc); muted loops carry a pause control. On pointer devices a loupe ring follows the cursor over the hero sheet and magnifies the frames.
 
-### Comment cards
-- The real Instagram comments as an HTML list, text verbatim. Linen Card surface (Dusk Wash for the author-liked one), 22px radius, Soft shadow, 36px round avatar cropped from the client's screenshot, username bold inline with the text, a meta row (age, likes in bold, "Responder"). Cards are 88% wide and alternate left and right like the original screenshot.
-- Hover (hover-capable pointers only): the card inside the list item lifts 5px and tilts ±0.7deg with the Lift shadow, siblings recede to 0.72 opacity, and the heart turns Mahogany Glow and beats once. Touch gets a 0.985 press. The heart is a drawn icon, never a like control.
-
-### Footer
-- Carbon field with film grain, a 210px logo on the left; on the right a copyright line (0.85rem, Linen at 0.74) above the credit "Powered by **Teixeira**" (0.72rem, Linen at 0.6) beside an original 22px outlined T monogram (1.6 stroke, mitered joins). Top padding is the seam plus 24px; 44px bottom (96px on mobile to clear the floating button).
-
-### Floating WhatsApp
-- 60px Dusk Blue circle fixed bottom-right with a Linen hairline ring; lifts 3px on hover.
+### WhatsApp FAB
+A 58px linen disc with carbon glyph, fixed bottom-right, circled by the double-ring drawn in after load. Hover lifts 3px.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** alternate Carbon (`#25211e`) and Linen (`#ebe4dc`) as full-width fields.
-- **Do** keep Dusk Blue and Rich Mahogany as solid circles or small pills only.
-- **Do** use the pill CTA with an arrow disc for every action, and point every action at WhatsApp.
-- **Do** set large type at weight 300 with one bold phrase, and use the Caslon initial at most once per headline.
-- **Do** show real photography and video (sepia-toned, inside phone frames or cropped by the field edge) as proof.
-- **Do** keep shadows soft, vertical and warm-black.
-- **Do** honor `prefers-reduced-motion` (already handled globally) and keep content visible without JavaScript.
+- **Do** put all set copy on a linen slip, turned between -1.2deg and 0.6deg, with the slip drop.
+- **Do** set headings at Figtree 300 with exactly one phrase at 800.
+- **Do** mark emphasis with grease pencil (ring, underline, tick, strike) drawn as SVG paths with pathLength 1.
+- **Do** remap pencil colours per surface: pencil-red-ink and dusk-blue on paper; pencil-red, pencil-red-light and pencil-blue on film.
+- **Do** keep photography sepia-desaturated in 3:2 frames on perforated strips, numbered by the running amber frame count.
+- **Do** snap compositions to the 12-column register and quarter frame rows.
+- **Do** keep every mark visible at rest; motion only animates it in.
 
 ### Don't:
-- **Don't** fill a section with Dusk Blue or Mahogany.
-- **Don't** use hard offset shadows, gradients as decoration, or stock agency icon grids. The sanctioned gradients are functional: the eased Field Seam between Carbon and Linen, and mask fades that feather photos into a field.
-- **Don't** invent metrics, testimonials, clients or pricing.
-- **Don't** retype the wordmark in a font. Use the supplied logo files.
-- **Don't** set the serif face anywhere except the single headline initial.
+- **Don't** use solid circles, CSS circles or alternating Carbon/Linen fields for the brand symbol; the rings are hand-drawn loops.
+- **Don't** introduce a saturated colour other than grease pencil; amber is print only.
+- **Don't** use the marker hand for set text or below 24px.
+- **Don't** round the corners of paper, frames or strips.
+- **Don't** place body copy directly on the film ground; on film, only titles, one-line captions, links, edge print and pencil.
+- **Don't** use hard offset shadows or glows; paper casts one soft drop.

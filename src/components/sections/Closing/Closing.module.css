@@ -1,0 +1,54 @@
+/* The close: the last strip ends on an empty frame circled twice, and the question on a large slip. */
+.closing {
+  --fw: clamp(200px, 21vw, 360px);
+  overflow: hidden;
+  padding-bottom: calc(var(--space-section) * 1.1);
+}
+
+/* The empty frame lands two thirds across the screen. */
+.strip {
+  margin-left: calc(66vw - var(--fw) / 2 - 5 * (var(--fw) + var(--gap)));
+}
+
+.yours {
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+.yours .note {
+  font-size: clamp(2.4rem, 1.6rem + 2.4vw, 4rem);
+  rotate: -6deg;
+}
+.rings {
+  --sw: 3.4;
+}
+.rings > svg + svg {
+  --draw-delay: 900ms;
+}
+
+.slip {
+  --rot: -0.8deg;
+  max-width: 900px;
+  margin: var(--space-xl) 0 0 auto;
+  padding: clamp(30px, 4.4vw, 72px);
+}
+.title {
+  font-size: clamp(2.2rem, 1.3rem + 3vw, 4.4rem);
+  line-height: 1.02;
+}
+.body {
+  margin-top: var(--space-m);
+}
+
+@media (max-width: 860px) {
+  .closing {
+    --fw: clamp(150px, 46vw, 220px);
+  }
+  /* The empty frame sits in the middle of the screen. */
+  .strip {
+    margin-left: calc((100vw - var(--fw)) / 2 - 5 * (var(--fw) + var(--gap)));
+  }
+  .slip {
+    margin: var(--space-l) 0 0;
+  }
+}

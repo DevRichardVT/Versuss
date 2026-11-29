@@ -1,52 +1,97 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T12:00:00Z",
+  "generatedAt": "2026-11-29T19:15:50.627Z",
   "title": "Design System: Versuss",
   "extensions": {
     "colorMeta": {
-      "carbon-black": {
-        "role": "primary",
-        "displayName": "Carbon Black",
-        "canonical": "#25211e",
+      "film-base": {
+        "role": "neutral",
+        "displayName": "Film Base",
+        "canonical": "#141210",
         "tonalRamp": [
-          "#0d0b0a",
-          "#171412",
-          "#25211e",
-          "#38332f",
-          "#524c46",
-          "#7a736b",
-          "#a8a199",
-          "#d6d1ca"
+          "#282624",
+          "#454342",
+          "#62605f",
+          "#7f7e7c",
+          "#9c9b9a",
+          "#b8b8b7",
+          "#d5d5d5",
+          "#f2f2f2"
         ]
       },
-      "carbon-hero": {
+      "rebate": {
         "role": "neutral",
-        "displayName": "Hero Carbon",
-        "canonical": "#2e2c2a",
+        "displayName": "Rebate",
+        "canonical": "#0b0a09",
         "tonalRamp": [
-          "#0f0e0d",
-          "#1a1918",
-          "#2e2c2a",
-          "#44413e",
-          "#5f5b57",
-          "#85817c",
-          "#b0ada9",
-          "#dcdad7"
+          "#272625",
+          "#444343",
+          "#616060",
+          "#7e7e7d",
+          "#9b9b9a",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
         ]
       },
-      "carbon-raised": {
+      "frame-dark": {
         "role": "neutral",
-        "displayName": "Raised Carbon",
-        "canonical": "#302b27",
+        "displayName": "Unexposed Frame",
+        "canonical": "#1b1815",
         "tonalRamp": [
-          "#100e0d",
-          "#1c1917",
-          "#302b27",
-          "#463f39",
-          "#625a52",
-          "#888077",
-          "#b3ada6",
-          "#dedad5"
+          "#292623",
+          "#454341",
+          "#62605e",
+          "#7f7d7c",
+          "#9c9b99",
+          "#b9b8b7",
+          "#d6d5d4",
+          "#f2f2f2"
+        ]
+      },
+      "fog-hi": {
+        "role": "neutral",
+        "displayName": "Fog, Lit Corner",
+        "canonical": "#2a2420",
+        "tonalRamp": [
+          "#2b2521",
+          "#48433f",
+          "#64605d",
+          "#817d7b",
+          "#9d9a99",
+          "#bab8b6",
+          "#d6d5d4",
+          "#f3f2f2"
+        ]
+      },
+      "fog-lo": {
+        "role": "neutral",
+        "displayName": "Fog, Shadow",
+        "canonical": "#1a1613",
+        "tonalRamp": [
+          "#292623",
+          "#464340",
+          "#63605e",
+          "#807d7c",
+          "#9c9b99",
+          "#b9b8b7",
+          "#d6d5d4",
+          "#f2f2f2"
+        ]
+      },
+      "edge-amber": {
+        "role": "tertiary",
+        "displayName": "Edge-Print Amber",
+        "canonical": "#c99a45",
+        "tonalRamp": [
+          "#312511",
+          "#56421d",
+          "#7b5e2a",
+          "#a07b37",
+          "#c59744",
+          "#d8b577",
+          "#e8d3af",
+          "#f8f2e7"
         ]
       },
       "linen": {
@@ -54,14 +99,89 @@
         "displayName": "Linen",
         "canonical": "#ebe4dc",
         "tonalRamp": [
-          "#4a4239",
-          "#6b6155",
-          "#8f8475",
-          "#b3a898",
-          "#cfc5b8",
-          "#e2d9cf",
-          "#ebe4dc",
-          "#f7f3ee"
+          "#272625",
+          "#454341",
+          "#63605d",
+          "#817d79",
+          "#9f9a95",
+          "#bdb7b1",
+          "#dbd4cd",
+          "#f5f2ee"
+        ]
+      },
+      "paper-bright": {
+        "role": "neutral",
+        "displayName": "Bright Paper",
+        "canonical": "#f5f0ea",
+        "tonalRamp": [
+          "#272625",
+          "#454342",
+          "#62605e",
+          "#807d7a",
+          "#9e9a97",
+          "#bbb7b3",
+          "#d9d5cf",
+          "#f6f2ec"
+        ]
+      },
+      "paper-edge": {
+        "role": "neutral",
+        "displayName": "Paper Edge",
+        "canonical": "#d9cfc3",
+        "tonalRamp": [
+          "#282624",
+          "#46433f",
+          "#65605a",
+          "#837d76",
+          "#a19a91",
+          "#c0b7ac",
+          "#ddd4c9",
+          "#f5f2ef"
+        ]
+      },
+      "carbon": {
+        "role": "neutral",
+        "displayName": "Carbon",
+        "canonical": "#25211e",
+        "tonalRamp": [
+          "#2a2623",
+          "#464340",
+          "#63605e",
+          "#807d7c",
+          "#9c9b99",
+          "#b9b8b7",
+          "#d6d5d4",
+          "#f2f2f2"
+        ]
+      },
+      "carbon-lift": {
+        "role": "neutral",
+        "displayName": "Carbon, Lifted",
+        "canonical": "#3a342f",
+        "tonalRamp": [
+          "#2a2622",
+          "#48433e",
+          "#65605c",
+          "#817d7a",
+          "#9d9a98",
+          "#bab8b6",
+          "#d6d5d4",
+          "#f3f2f2"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#5a514a",
+        "tonalRamp": [
+          "#2a2622",
+          "#4a423d",
+          "#685f59",
+          "#837d77",
+          "#9f9a96",
+          "#bbb7b5",
+          "#d7d5d3",
+          "#f3f2f2"
         ]
       },
       "dusk-blue": {
@@ -69,361 +189,350 @@
         "displayName": "Dusk Blue",
         "canonical": "#48578e",
         "tonalRamp": [
-          "#141a30",
-          "#202a4b",
-          "#35416f",
-          "#48578e",
-          "#55669f",
-          "#8e9bd0",
-          "#bcc4e6",
-          "#e3e7f5"
+          "#1f263e",
+          "#37436d",
+          "#526094",
+          "#717da8",
+          "#919abb",
+          "#b1b8cf",
+          "#d1d5e3",
+          "#f1f2f6"
         ]
       },
       "rich-mahogany": {
-        "role": "tertiary",
+        "role": "primary",
         "displayName": "Rich Mahogany",
         "canonical": "#301015",
         "tonalRamp": [
-          "#120508",
-          "#1f0a0e",
-          "#301015",
-          "#4a1a21",
-          "#7a2f39",
-          "#a5404d",
-          "#cf8791",
-          "#ecc9ce"
+          "#3d2024",
+          "#573e42",
+          "#725c5f",
+          "#8c7a7c",
+          "#a6989a",
+          "#c0b6b7",
+          "#dad4d5",
+          "#f4f2f2"
         ]
       },
-      "mock-screen": {
-        "role": "neutral",
-        "displayName": "Mockup Screen",
-        "canonical": "#fbf8f5",
+      "pencil-red": {
+        "role": "primary",
+        "displayName": "Grease-Pencil Red",
+        "canonical": "#c23b44",
         "tonalRamp": [
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5",
-          "#fbf8f5"
+          "#541a1d",
+          "#942d34",
+          "#c5454d",
+          "#d0676e",
+          "#da898f",
+          "#e5abaf",
+          "#f0ced0",
+          "#faf0f1"
         ]
       },
-      "mock-ring": {
-        "role": "neutral",
-        "displayName": "Mockup Ring",
-        "canonical": "#d4ccc3",
+      "pencil-red-light": {
+        "role": "primary",
+        "displayName": "Grease-Pencil Red, Handwriting",
+        "canonical": "#e0666d",
         "tonalRamp": [
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3",
-          "#d4ccc3"
+          "#431e20",
+          "#763639",
+          "#a84d52",
+          "#db646b",
+          "#e6868b",
+          "#eea9ad",
+          "#f5cccf",
+          "#fcf0f0"
         ]
       },
-      "mock-bezel-black": {
-        "role": "neutral",
-        "displayName": "Mockup Bezel Black",
-        "canonical": "#000000",
+      "pencil-red-ink": {
+        "role": "primary",
+        "displayName": "Grease-Pencil Red, On Paper",
+        "canonical": "#a3202a",
         "tonalRamp": [
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000"
+          "#67141b",
+          "#a62831",
+          "#b44951",
+          "#c26b71",
+          "#d08c91",
+          "#ddaeb1",
+          "#ebcfd1",
+          "#f9f0f1"
         ]
       },
-      "instagram-glyph-magenta": {
-        "role": "neutral",
-        "displayName": "Instagram Glyph Magenta",
-        "canonical": "#c13584",
-        "tonalRamp": [
-          "#c13584",
-          "#c13584",
-          "#c13584",
-          "#c13584",
-          "#c13584",
-          "#c13584",
-          "#c13584",
-          "#c13584"
-        ]
-      },
-      "dusk-wash": {
+      "pencil-blue": {
         "role": "secondary",
-        "displayName": "Dusk Wash",
-        "canonical": "#e2e3ee",
-        "purpose": "Highlighted comment card (the one liked by the author). Surface only, never a field."
+        "displayName": "Grease-Pencil Dusk",
+        "canonical": "#7486cc",
+        "tonalRamp": [
+          "#21263a",
+          "#3a4366",
+          "#536092",
+          "#6c7dbe",
+          "#8b9ad4",
+          "#adb7e1",
+          "#ced5ed",
+          "#f0f2fa"
+        ]
       },
-      "linen-card": {
-        "displayName": "Linen Card",
-        "canonical": "#f4efe9"
+      "shadow-deep": {
+        "role": "neutral",
+        "displayName": "Deep Shadow",
+        "canonical": "#050403",
+        "tonalRamp": [
+          "#272625",
+          "#444343",
+          "#616060",
+          "#7e7e7d",
+          "#9b9b9a",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero headline, light weight with one bold phrase."
+        "purpose": "The hero question on its slip; one phrase at 800 with a pencil underline."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section titles, light weight with one bold phrase."
+        "purpose": "Section titles on slips; one phrase at 800."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Carousel and step titles, bold."
+        "purpose": "Small heads: comments label on film (300), calendar title on paper (800)."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Paragraphs, 58ch measure."
+        "purpose": "Slip copy in muted ink, max 62ch."
       },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Tags, badges, calendar and counter text."
+      "small": {
+        "displayName": "Small",
+        "purpose": "Nav links, legends, comment meta."
       },
-      "initial": {
-        "displayName": "Initial",
-        "purpose": "Single enlarged Caslon capital opening a headline."
+      "edge-print": {
+        "displayName": "Edge Print",
+        "purpose": "Amber frame numbers and maker print on rails and strips only."
+      },
+      "hand": {
+        "displayName": "Grease-Pencil Hand",
+        "purpose": "Pencil notes only; never set text, never under 24px."
       }
     },
     "shadows": [
       {
-        "name": "soft",
-        "value": "0 18px 40px -18px rgb(20 14 10 / 0.45)",
-        "purpose": "Resting CTAs, callouts, pills."
+        "name": "slip-drop",
+        "value": "0 1px 1px color-mix(in oklab, #050403 40%, transparent), 0 26px 44px -22px color-mix(in oklab, #050403 85%, transparent)",
+        "purpose": "Every paper slip, tag and the calendar sheet."
       },
       {
-        "name": "lift",
-        "value": "0 30px 60px -24px rgb(20 14 10 / 0.55)",
-        "purpose": "Hovered CTAs, phone frames, video card, calendar."
+        "name": "strip-lift",
+        "value": "0 1px 0 color-mix(in oklab, #ebe4dc 6%, transparent) inset, 0 22px 36px -20px #050403",
+        "purpose": "Film strips on the table."
       },
       {
-        "name": "bubble",
-        "value": "0 30px 50px -30px rgb(0 0 0 / 0.7)",
-        "purpose": "Large circular step discs."
+        "name": "pill-drop",
+        "value": "0 14px 24px -14px #050403",
+        "purpose": "Default and large pills; the small pill is flat."
+      },
+      {
+        "name": "disc-drop",
+        "value": "0 16px 28px -12px #050403",
+        "purpose": "WhatsApp FAB."
+      },
+      {
+        "name": "loupe",
+        "value": "0 0 0 2px color-mix(in oklab, #ebe4dc 82%, transparent), 0 0 0 7px color-mix(in oklab, #0b0a09 70%, transparent), 0 28px 44px -16px #050403",
+        "purpose": "The magnifier glass over the hero sheet."
       }
     ],
     "motion": [
       {
         "name": "ease-out",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "All entrances, hovers and carousel moves."
+        "purpose": "State changes, reveals, strip advance."
       },
       {
-        "name": "state",
-        "value": "200ms to 350ms",
-        "purpose": "Hover and focus feedback."
+        "name": "ease-pencil",
+        "value": "cubic-bezier(0.55, 0.1, 0.25, 1)",
+        "purpose": "Pencil marks drawing in via stroke-dashoffset."
       },
       {
-        "name": "hero-in",
-        "value": "1100ms ease-out, 90ms stagger, translateY(22px)",
-        "purpose": "The page’s one load moment."
+        "name": "dur-fast",
+        "value": "180ms",
+        "purpose": "Background hovers, loupe fade."
+      },
+      {
+        "name": "dur-base",
+        "value": "300ms",
+        "purpose": "Translations, header band."
+      },
+      {
+        "name": "dur-slow",
+        "value": "480ms",
+        "purpose": "Image filter, video fade, passed-act colour."
+      },
+      {
+        "name": "pencil-draw",
+        "value": "900-1000ms, stagger 80ms",
+        "purpose": "Marks drawn once on reveal or load; fully drawn at rest under reduced motion or without JS."
       },
       {
         "name": "reveal",
-        "value": "opacity 800ms, transform 1000ms (translateY 32px or scale 0.86), 80ms stagger per batch (max 5), set by Reveal",
-        "purpose": "Scroll reveal, armed only once JS runs; transform and opacity only."
+        "value": "opacity 700ms + translateY(28px) 900ms, stagger 80ms",
+        "purpose": "Blocks enter once on scroll; visible by default until the observer arms."
       },
       {
-        "name": "drift",
-        "value": "translate ±18–36px linked to view() timeline",
-        "purpose": "Parallax on the audiovisual photo, lens, profile ring and closing rings; absent under reduced motion or without scroll-timeline support."
-      },
-      {
-        "name": "header-compact",
-        "value": "450ms ease-out: padding 28px to 13px, logo scale 0.82, backdrop layer opacity 0 to 1",
-        "purpose": "Header turns into a compact translucent carbon bar once the page scrolls past 24px."
-      },
-      {
-        "name": "comment-hover",
-        "value": "450ms ease-out: card translateY(-5px) rotate(±0.7deg), shadow soft to lift, siblings opacity 0.72; heart beats 650ms",
-        "purpose": "Tactile feedback on the comment cards, hover-capable pointers only."
+        "name": "strip-advance",
+        "value": "1000ms, stagger 90ms",
+        "purpose": "Hero strips slide in from the right once."
       }
     ],
     "breakpoints": [
       {
-        "name": "carousel",
-        "value": "640px"
+        "name": "small-phone",
+        "value": "380px"
       },
       {
-        "name": "mobile-nav",
-        "value": "560px"
+        "name": "phone",
+        "value": "600px"
       },
       {
-        "name": "stack",
+        "name": "hero-column",
+        "value": "760px"
+      },
+      {
+        "name": "tablet",
         "value": "860px"
       },
       {
-        "name": "collapse",
+        "name": "grid-collapse",
+        "value": "960px"
+      },
+      {
+        "name": "laptop",
         "value": "1100px"
       }
-    ],
-    "seam": {
-      "value": "--seam: clamp(64px, 7vw, 112px); sine-eased color-mix ramp (50/31/15/4/0%) each side of a Carbon/Linen boundary",
-      "purpose": "Functional blend between alternating fields; computed from DOM order with [data-field] neighbour selectors in globals.css."
-    }
+    ]
   },
   "components": [
     {
-      "name": "CTA Pill (linen)",
+      "name": "Primary Pill",
       "kind": "button",
-      "refersTo": "cta-linen",
-      "description": "Primary action on Carbon fields: linen pill with a Dusk arrow disc.",
-      "html": "<a class=\"ds-cta\" href=\"#\">Solicitar diagnóstico <span class=\"ds-disc\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
-      "css": ".ds-cta{display:inline-flex;align-items:center;gap:22px;min-height:58px;padding:8px 8px 8px 28px;border-radius:999px;background:#ebe4dc;color:#25211e;font-weight:700;font-size:1rem;text-decoration:none;box-shadow:0 18px 40px -18px rgb(20 14 10/.45);transition:background-color 250ms,box-shadow 250ms,transform 250ms cubic-bezier(.16,1,.3,1)}.ds-cta:hover{background:#f4efe9;transform:translateY(-2px);box-shadow:0 30px 60px -24px rgb(20 14 10/.55)}.ds-cta:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}.ds-disc{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#48578e;color:#ebe4dc;transition:transform 350ms cubic-bezier(.16,1,.3,1)}.ds-cta:hover .ds-disc{transform:translateX(4px)}.ds-disc svg{width:18px;height:18px}"
+      "refersTo": "button-primary",
+      "description": "Main CTA: carbon pill with a pencil arrow; a pencil loop draws around it on hover or focus.",
+      "html": "<a class=\"ds-cta\" href=\"#\">Solicitar diagnóstico<svg class=\"ds-arrow\" viewBox=\"0 0 40 14\" aria-hidden=\"true\"><path d=\"M2 8C12 6 24 7 36 7M29 2C32 4 35 6 37 7C34 9 31 11 29 13\" pathLength=\"1\"/></svg><svg class=\"ds-ring\" viewBox=\"0 0 320 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M106 12C150 6 250 8 300 30C330 50 290 75 200 87C120 95 30 85 18 66C10 45 60 20 150 12C170 10 185 10 189 10\" pathLength=\"1\"/></svg></a>",
+      "css": ".ds-cta{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:0 22px 0 28px;border-radius:999px;background:#25211e;color:#ebe4dc;font:700 1.02rem/1 Figtree,ui-sans-serif,system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 14px 24px -14px #050403;transition:background-color 180ms cubic-bezier(.16,1,.3,1)}.ds-cta svg{fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.ds-arrow{width:38px;height:14px;transition:translate 300ms cubic-bezier(.16,1,.3,1)}.ds-arrow path{stroke:#e0666d;stroke-width:3.2}.ds-ring{position:absolute;z-index:-1;inset:-12px -16px;width:calc(100% + 32px);height:calc(100% + 24px)}.ds-ring path{stroke:#c23b44;stroke-width:3;stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 520ms cubic-bezier(.55,.1,.25,1)}.ds-cta:hover{background:#3a342f}.ds-cta:hover .ds-arrow{translate:4px 0}.ds-cta:hover .ds-ring path,.ds-cta:focus-visible .ds-ring path{stroke-dashoffset:0}.ds-cta:focus-visible{outline:2px solid #7486cc;outline-offset:3px}.ds-cta:active{translate:0 1px}"
     },
     {
-      "name": "CTA Pill (dark)",
+      "name": "Paper Pill",
       "kind": "button",
-      "refersTo": "cta-dark",
-      "description": "Primary action on Linen fields.",
-      "html": "<a class=\"ds-cta-dark\" href=\"#\">Solicitar diagnóstico <span class=\"ds-disc2\"></span></a>",
-      "css": ".ds-cta-dark{display:inline-flex;align-items:center;gap:22px;min-height:58px;padding:8px 8px 8px 28px;border-radius:999px;background:#25211e;color:#ebe4dc;font-weight:700;text-decoration:none;box-shadow:0 18px 40px -18px rgb(20 14 10/.45);transition:background-color 250ms,transform 250ms}.ds-cta-dark:hover{background:#36302b;transform:translateY(-2px)}.ds-cta-dark:focus-visible{outline:2px solid #48578e;outline-offset:3px}.ds-disc2{width:42px;height:42px;border-radius:50%;background:#48578e}"
+      "refersTo": "button-paper",
+      "description": "Linen pill for a lighter action on the film ground.",
+      "html": "<a class=\"ds-cta-paper\" href=\"#\">Ver case Autotec</a>",
+      "css": ".ds-cta-paper{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:999px;background:#ebe4dc;color:#25211e;font:700 1.02rem/1 Figtree,ui-sans-serif,system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 24px -14px #050403;transition:background-color 180ms cubic-bezier(.16,1,.3,1)}.ds-cta-paper:hover{background:#f5f0ea}.ds-cta-paper:focus-visible{outline:2px solid #7486cc;outline-offset:3px}.ds-cta-paper:active{translate:0 1px}"
     },
     {
-      "name": "Header CTA",
+      "name": "Header",
       "kind": "nav",
-      "refersTo": "nav-cta",
-      "description": "Compact Dusk pill in the top bar.",
-      "html": "<a class=\"ds-nav-cta\" href=\"#\">Solicitar diagnóstico</a>",
-      "css": ".ds-nav-cta{display:inline-block;padding:11px 22px;border-radius:999px;background:#48578e;color:#ebe4dc;font-size:.9rem;font-weight:600;text-decoration:none;transition:background-color 200ms}.ds-nav-cta:hover{background:#55669f}.ds-nav-cta:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}"
+      "refersTo": "header-compact",
+      "description": "Fixed 64px bar; once scrolled a rebate band with a perforated lower rail. Links take a pencil underline on hover.",
+      "html": "<header class=\"ds-nav\"><strong class=\"ds-word\">VERSUSS</strong><nav><a class=\"ds-link\" href=\"#\">Ver case Autotec</a><a class=\"ds-pill\" href=\"#\">Solicitar diagnóstico</a></nav></header>",
+      "css": ".ds-nav{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;padding-inline:24px;background:#0b0a09;color:#ebe4dc;font-family:Figtree,ui-sans-serif,system-ui,sans-serif}.ds-nav::after{content:\"\";position:absolute;inset:auto 0 -9px;height:9px;background:#0b0a09 repeating-linear-gradient(90deg,transparent 0 7px,#362f29 7px 13px,transparent 13px 26px)}.ds-word{letter-spacing:.2em}.ds-nav nav{display:flex;align-items:center;gap:24px}.ds-link{color:#ebe4dc;font-size:.95rem;font-weight:500;text-decoration:none;padding-block:10px;background:linear-gradient(#c23b44,#c23b44) 0 100%/0 3px no-repeat;transition:background-size 420ms cubic-bezier(.55,.1,.25,1)}.ds-link:hover,.ds-link:focus-visible{background-size:100% 3px}.ds-pill{min-height:42px;display:inline-flex;align-items:center;padding:0 20px;border-radius:999px;background:#25211e;color:#ebe4dc;font-weight:700;font-size:.94rem;text-decoration:none}.ds-pill:hover{background:#3a342f}.ds-nav a:focus-visible{outline:2px solid #7486cc;outline-offset:3px}"
     },
     {
-      "name": "Callout",
+      "name": "Linen Slip",
       "kind": "card",
-      "refersTo": "callout",
-      "description": "Carbon statement card with a Dusk Light dot.",
-      "html": "<div class=\"ds-callout\"><i class=\"ds-dot\"></i><p><strong>Seus clientes</strong> avaliam online antes de comprar.</p></div>",
-      "css": ".ds-callout{display:flex;align-items:center;gap:16px;max-width:540px;padding:18px 26px;border-radius:22px;background:#25211e;color:rgb(235 228 220/.74);line-height:1.55;box-shadow:0 18px 40px -18px rgb(20 14 10/.45)}.ds-callout p{margin:0}.ds-callout strong{color:#ebe4dc}.ds-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#8e9bd0}"
+      "refersTo": "slip",
+      "description": "The container for all set copy: square linen paper, hand-turned, soft drop, one bold phrase in a light heading.",
+      "html": "<article class=\"ds-slip\"><h2 class=\"ds-h2\">A qualidade que seu cliente vive <strong>também precisa aparecer no digital.</strong></h2><p class=\"ds-body\">Antes de comprar ou contratar, muita gente abre o perfil da empresa.</p></article>",
+      "css": ".ds-slip{max-width:560px;padding:clamp(26px,3.2vw,52px);background:#ebe4dc;color:#25211e;rotate:-.6deg;box-shadow:0 1px 1px color-mix(in oklab,#050403 40%,transparent),0 26px 44px -22px color-mix(in oklab,#050403 85%,transparent);font-family:Figtree,ui-sans-serif,system-ui,sans-serif}.ds-h2{margin:0;font-size:clamp(1.95rem,1.3rem + 2.3vw,3.6rem);line-height:1.06;font-weight:300;letter-spacing:-.022em}.ds-h2 strong{font-weight:800}.ds-body{margin:24px 0 0;max-width:62ch;font-size:1.0625rem;line-height:1.62;color:#5a514a}"
     },
     {
-      "name": "Tag",
-      "kind": "chip",
-      "description": "Outlined uppercase pill with a colored dot, on dark fields.",
-      "html": "<span class=\"ds-tag\"><i></i>Gravação</span>",
-      "css": ".ds-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid rgb(235 228 220/.22);border-radius:999px;background:#25211e;font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgb(235 228 220/.74)}.ds-tag i{width:6px;height:6px;border-radius:50%;background:#a5404d}"
-    },
-    {
-      "name": "Benefit Pill",
-      "kind": "chip",
-      "refersTo": "benefit-pill",
-      "description": "Raised Carbon row with a circular icon holder.",
-      "html": "<div class=\"ds-benefit\"><span class=\"ds-bicon\"></span>Calendário mensal completo</div>",
-      "css": ".ds-benefit{display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border:1px solid rgb(235 228 220/.22);border-radius:999px;background:#302b27;font-size:.84rem;color:rgb(235 228 220/.74)}.ds-bicon{width:38px;height:38px;border-radius:50%;background:#48578e}"
-    },
-    {
-      "name": "Step Circle",
+      "name": "Film Strip",
       "kind": "custom",
-      "description": "Ring-diagram step: solid circle in a brand color with number, title and short text.",
-      "html": "<div class=\"ds-step\"><span>01</span><h3>Planejamos</h3><p>Entendemos o negócio.</p></div>",
-      "css": ".ds-step{width:200px;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:22px;border-radius:50%;text-align:center;background:#48578e;color:#ebe4dc;box-shadow:0 30px 50px -30px rgb(0 0 0/.7)}.ds-step span{font-size:.7rem;font-weight:600;letter-spacing:.16em;color:rgb(235 228 220/.95)}.ds-step h3{margin:0;font-size:1.2rem;font-weight:700;letter-spacing:-.015em}.ds-step p{margin:0;font-size:.78rem;line-height:1.38;color:rgb(235 228 220/.95)}"
+      "refersTo": "film-frame",
+      "description": "Rebate band with perforated rails, sepia 3:2 frames, a fogged blank frame and amber running edge print.",
+      "html": "<div class=\"ds-strip\"><span class=\"ds-maker\">VERSUSS 400</span><div class=\"ds-frame\"></div><div class=\"ds-frame\"></div><div class=\"ds-frame ds-blank\"></div><span class=\"ds-edge\">12 &#9656;</span></div>",
+      "css": ".ds-strip{position:relative;display:flex;gap:8px;padding-block:28px;background:#0b0a09;box-shadow:0 1px 0 color-mix(in oklab,#ebe4dc 6%,transparent) inset,0 22px 36px -20px #050403}.ds-strip::before,.ds-strip::after{content:\"\";position:absolute;inset-inline:0;height:9px;background:repeating-linear-gradient(90deg,transparent 0 6px,#362f29 6px 12px,transparent 12px 20px)}.ds-strip::before{top:9px}.ds-strip::after{bottom:15px}.ds-frame{width:150px;aspect-ratio:3/2;background:linear-gradient(135deg,#6b5a48,#2f2620);filter:sepia(.5) saturate(.55) contrast(1.06) brightness(.9)}.ds-blank{background:radial-gradient(120% 90% at 85% 10%,color-mix(in oklab,#c99a45 14%,transparent),transparent 60%),linear-gradient(160deg,#2a2420,#1a1613 70%);filter:none}.ds-maker,.ds-edge{position:absolute;font:700 10.5px/1 Figtree,ui-sans-serif,system-ui,sans-serif;color:#c99a45;letter-spacing:.12em;font-variant-numeric:tabular-nums}.ds-maker{top:2px;left:220px;letter-spacing:.32em;opacity:.85}.ds-edge{bottom:4px;left:4px}"
     },
     {
-      "name": "Calendar Card",
-      "kind": "card",
-      "refersTo": "calendar-card",
-      "description": "Monthly calendar with colored day circles.",
-      "html": "<div class=\"ds-cal\"><p>Novembro</p><div class=\"ds-grid\"><b>D</b><b>S</b><b>T</b><b>Q</b><b>Q</b><b>S</b><b>S</b><i>3</i><i data-ev=\"g\">4</i><i>5</i><i data-ev=\"p\">6</i><i>7</i><i data-ev=\"r\">8</i><i>9</i></div></div>",
-      "css": ".ds-cal{width:260px;padding:20px;border-radius:22px;background:#f4efe9;color:#25211e;box-shadow:0 30px 60px -24px rgb(20 14 10/.55)}.ds-cal p{margin:0 0 12px;font-weight:700;font-size:.9rem}.ds-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px 2px;text-align:center;font-variant-numeric:tabular-nums}.ds-grid b{font-size:.6rem;color:rgb(37 33 30/.78)}.ds-grid i{display:grid;place-items:center;width:28px;aspect-ratio:1;margin-inline:auto;border-radius:50%;font-style:normal;font-size:.68rem;color:rgb(37 33 30/.7)}.ds-grid i[data-ev]{color:#ebe4dc;font-weight:700}.ds-grid i[data-ev=g]{background:#301015}.ds-grid i[data-ev=p]{background:#48578e}.ds-grid i[data-ev=r]{background:#25211e}"
+      "name": "Grease-Pencil Double Ring",
+      "kind": "custom",
+      "description": "The brand symbol drawn by hand: a mahogany-red loop and a dusk loop shifted right, drawn in once.",
+      "html": "<span class=\"ds-rings\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path class=\"r\" d=\"M29 12C45 5 70 10 85 25C97 40 95 65 78 80C60 93 30 92 17 77C6 60 8 35 22 20C32 11 45 9 53 10\" pathLength=\"1\"/></svg><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path class=\"b\" d=\"M87 24C95 40 94 62 82 77C68 92 40 96 24 85C10 72 6 50 12 33C20 15 40 6 61 12C75 16 86 26 90 39\" pathLength=\"1\"/></svg></span>",
+      "css": ".ds-rings{position:relative;display:inline-block;width:140px;height:140px}.ds-rings svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.ds-rings svg+svg{translate:11% 3%}.ds-rings path{stroke-width:3.4;stroke-dasharray:1 1;stroke-dashoffset:0;animation:ds-draw 1000ms cubic-bezier(.55,.1,.25,1) both}.ds-rings svg+svg path{animation-delay:550ms}.ds-rings .r{stroke:#c23b44}.ds-rings .b{stroke:#7486cc}@keyframes ds-draw{from{stroke-dashoffset:1}}@media (prefers-reduced-motion:reduce){.ds-rings path{animation:none}}"
     },
     {
-      "name": "Floating WhatsApp",
+      "name": "Pencil Note Tag",
+      "kind": "chip",
+      "description": "A small linen tag turned -4deg carrying a marker note in on-paper pencil red.",
+      "html": "<span class=\"ds-tag\">isso vale mostrar</span>",
+      "css": ".ds-tag{display:inline-block;padding:4px 12px 6px 14px;background:#ebe4dc;color:#a3202a;rotate:-4deg;font:400 clamp(1.55rem,1.25rem + .9vw,2.15rem)/1.05 \"Covered By Your Grace\",\"Segoe Print\",cursive;box-shadow:0 1px 1px color-mix(in oklab,#050403 40%,transparent),0 26px 44px -22px color-mix(in oklab,#050403 85%,transparent)}"
+    },
+    {
+      "name": "WhatsApp FAB",
       "kind": "button",
       "refersTo": "whatsapp-fab",
-      "description": "Fixed Dusk circle bottom-right on every screen size.",
-      "html": "<a class=\"ds-fab\" href=\"#\" aria-label=\"WhatsApp\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"12\" cy=\"12\" r=\"6\"/></svg></a>",
-      "css": ".ds-fab{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#48578e;color:#ebe4dc;box-shadow:0 0 0 1px rgb(235 228 220/.3),0 16px 30px -10px rgb(20 14 10/.6);transition:transform 250ms cubic-bezier(.16,1,.3,1),background-color 200ms}.ds-fab:hover{background:#55669f;transform:translateY(-3px)}.ds-fab:focus-visible{outline:2px solid #8e9bd0;outline-offset:3px}.ds-fab svg{width:28px;height:28px}"
-    },
-    {
-      "name": "Footer",
-      "kind": "custom",
-      "refersTo": "footer",
-      "description": "Carbon footer with logo and copyright.",
-      "html": "<footer class=\"ds-footer\"><span class=\"ds-flogo\">VERSUSS</span><p>© 2026 Versuss. Gestão de Presença Digital.</p></footer>",
-      "css": ".ds-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 40px;padding:44px 20px;background:#25211e;color:rgb(235 228 220/.74)}.ds-footer p{margin:0;font-size:.85rem}.ds-flogo{width:210px;font-weight:800;letter-spacing:.2em;color:#ebe4dc}"
-    },
-    {
-      "name": "Sticky Header",
-      "kind": "navigation",
-      "refersTo": "header-compact",
-      "description": "Fixed top bar. Transparent over the hero; after 24px of scroll it compacts and gains a Carbon 0.78 backdrop with 16px blur, a Linen 0.1 hairline and a soft shadow. Anchors land below it via scroll-padding-top: var(--header-h)."
-    },
-    {
-      "name": "Comment Card",
-      "kind": "card",
-      "refersTo": "comment-card",
-      "description": "Real Instagram comment rebuilt in page styling: Linen Card surface, 22px radius, 36px round avatar, bold username inline with verbatim text, meta row (age, likes, Responder). Cards stagger left and right in a list; on hover the card lifts and tilts, siblings recede and the heart beats. The author-liked comment uses Dusk Wash and a Mahogany Glow heart with its count."
-    },
-    {
-      "name": "Footer Credit",
-      "kind": "footer",
-      "refersTo": "footer-credit",
-      "description": "\"Powered by Teixeira\" in 0.72rem Linen 0.6, beside an original 22px outlined T monogram (1.6 stroke, mitered joins, Linen 0.8). Not a link."
+      "description": "Linen disc fixed bottom-right, circled by the double ring.",
+      "html": "<a class=\"ds-fab\" href=\"#\" aria-label=\"WhatsApp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></a>",
+      "css": ".ds-fab{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#ebe4dc;color:#25211e;box-shadow:0 16px 28px -12px #050403;transition:translate 300ms cubic-bezier(.16,1,.3,1)}.ds-fab svg{width:28px;height:28px}.ds-fab:hover{translate:0 -3px}.ds-fab:focus-visible{outline:2px solid #7486cc;outline-offset:12px}"
     }
   ],
   "narrative": {
-    "northStar": "The Two-Ring Studio",
-    "overview": "Versuss is a Brazilian Portuguese landing page for a digital presence management company. The page proves craft by playing the client's real work in frame instead of claiming it. Full-width fields alternate between Carbon Black and Linen. Dusk Blue and Rich Mahogany never fill a field. They appear only as solid circles. The brand's two-ring symbol is the recurring device: hero rings frame the photograph, a dotted ring diagram orbits the four process steps, and faint rings sit behind the closing call to action.",
+    "northStar": "Folha de contato",
+    "overview": "The page is a photographic contact sheet laid on an editing table. The ground is near-black film base with a faint static grain; 35mm strips with sprocket holes and amber edge print run across it, carrying real stills from client work, desaturated to sepia. Copy never sits directly on the film: it lives on linen paper slips laid over the sheet, each turned a fraction of a degree by hand and lifted by a soft drop. The only saturated colour in the system is grease pencil: mahogany-red and dusk-blue loops, ticks, strikes, arrows and short handwritten notes that mark what deserves to be shown.\n\nEverything sits on the sheet's register: a 12-column grid with a frame row of eight perforations, drawn as a hairline guide on wide screens and bounded by perforated rails whose amber numerals keep a single running frame count from hero to close. Density is calm and editorial; the motion is physical (strips advance in, slips settle, pencil draws itself on), never decorative.\n\nThe brand symbol, two overlapping rings, appears only as two hand-drawn loops (a mahogany ring and a dusk ring shifted right), never as solid circles or a CSS shape.",
     "keyCharacteristics": [
-      "Alternating Carbon and Linen fields. Accent colors live only in solid circles and small pills.",
-      "Circle and pill geometry throughout. Rectangles are rare and always softly rounded.",
-      "Light-weight headlines (300) with one bold (700) phrase.",
-      "Soft, long, low-opacity shadows. No hard offsets.",
-      "Sepia monochrome photography and real video inside phone frames.",
-      "One load moment (hero stagger) and one scroll reveal. Everything else is state feedback."
+      "Film-base dark ground with baked grain; sepia stills in 3:2 frames on perforated strips.",
+      "Linen slips carry all set copy; slightly rotated, softly shadowed, square-cornered.",
+      "Grease pencil (SVG paths, roughened by a shared filter) is the one saturated voice.",
+      "Figtree light (300) for headings with one heavy (800) phrase; a marker hand only for pencil notes.",
+      "Amber edge print as a running frame count on rails and strips."
     ],
     "rules": [
       {
-        "name": "The Circles-Only Accent Rule",
-        "body": "Dusk Blue and Rich Mahogany are never full-width fields or section backgrounds. They appear as solid circles or small pills. Fields are Carbon or Linen.",
+        "name": "The Only-Pencil-Is-Saturated Rule",
+        "body": "Grease pencil is the only warm saturated colour on the page. Photography is sepia-desaturated (sepia 0.5, saturate 0.55) so the pencil reads as the editor's mark.",
         "section": "colors"
       },
       {
-        "name": "The One Action Rule",
-        "body": "Dusk Blue means \"act\". Reserve it for CTAs, focus and the floating WhatsApp button, plus the data circles that share the palette.",
+        "name": "The Paper-Remaps-Pencil Rule",
+        "body": "On linen or bright paper, red pencil switches to pencil-red-ink and blue pencil to dusk-blue; on the carbon pill the arrow keeps pencil-red-light. Pencil on film uses pencil-red, pencil-red-light and pencil-blue. Each surface sets these remaps once; components inherit them.",
         "section": "colors"
       },
       {
-        "name": "The Light-Plus-One-Bold Rule",
-        "body": "Large type is light (300); one phrase per headline is bold (700). Never set a whole headline bold.",
+        "name": "The One-Bold-Phrase Rule",
+        "body": "Headings are set at 300; exactly one phrase per heading goes to 800. Never a whole heading in bold.",
         "section": "typography"
       },
       {
-        "name": "The Single Serif Rule",
-        "body": "The serif face appears only as one opening initial per headline. It is never body, label or UI text.",
+        "name": "The Hand-Is-Pencil Rule",
+        "body": "The marker face is only ever a pencil note on or beside a mark. It never sets headings, body, labels or buttons, and never drops below 24px.",
         "section": "typography"
       },
       {
-        "name": "The Soft-Shadow Rule",
-        "body": "Shadows are tinted warm-black, offset only vertically, and heavily negative-spread. No hard offset or colored shadows.",
+        "name": "The Hand-Placed Rule",
+        "body": "Paper is turned, never straight: slips rotate between -1.2deg and 0.6deg, small tags and notes up to 3-6deg. Film and frames are never rotated.",
         "section": "elevation"
-      },
-      {
-        "name": "The Mockup Exception Rule",
-        "body": "Non-brand colors and cqi-based radii and type are allowed only inside device mockups.",
-        "section": "colors"
       }
     ],
     "dos": [
-      "Do alternate Carbon (#25211e) and Linen (#ebe4dc) as full-width fields.",
-      "Do keep Dusk Blue and Rich Mahogany as solid circles or small pills only.",
-      "Do use the pill CTA with an arrow disc for every action, and point every action at WhatsApp.",
-      "Do set large type at weight 300 with one bold phrase, and use the Caslon initial at most once per headline.",
-      "Do show real photography and video (sepia-toned, inside phone frames or cropped by the field edge) as proof.",
-      "Do keep shadows soft, vertical and warm-black.",
-      "Do honor prefers-reduced-motion (already handled globally) and keep content visible without JavaScript."
+      "**Do** put all set copy on a linen slip, turned between -1.2deg and 0.6deg, with the slip drop.",
+      "**Do** set headings at Figtree 300 with exactly one phrase at 800.",
+      "**Do** mark emphasis with grease pencil (ring, underline, tick, strike) drawn as SVG paths with pathLength 1.",
+      "**Do** remap pencil colours per surface: pencil-red-ink and dusk-blue on paper; pencil-red, pencil-red-light and pencil-blue on film.",
+      "**Do** keep photography sepia-desaturated in 3:2 frames on perforated strips, numbered by the running amber frame count.",
+      "**Do** snap compositions to the 12-column register and quarter frame rows.",
+      "**Do** keep every mark visible at rest; motion only animates it in."
     ],
     "donts": [
-      "Don't fill a section with Dusk Blue or Mahogany.",
-      "Don't use hard offset shadows, gradients as decoration, or stock agency icon grids.",
-      "Don't invent metrics, testimonials, clients or pricing.",
-      "Don't retype the wordmark in a font. Use the supplied logo files.",
-      "Don't set the serif face anywhere except the single headline initial."
+      "**Don't** use solid circles, CSS circles or alternating Carbon/Linen fields for the brand symbol; the rings are hand-drawn loops.",
+      "**Don't** introduce a saturated colour other than grease pencil; amber is print only.",
+      "**Don't** use the marker hand for set text or below 24px.",
+      "**Don't** round the corners of paper, frames or strips.",
+      "**Don't** place body copy directly on the film ground; on film, only titles, one-line captions, links, edge print and pencil.",
+      "**Don't** use hard offset shadows or glows; paper casts one soft drop."
     ]
   }
 }

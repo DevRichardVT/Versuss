@@ -1,0 +1,52 @@
+.host {
+  position: relative;
+}
+.host[data-loupe] {
+  cursor: none;
+}
+.host[data-loupe] button {
+  cursor: pointer;
+}
+
+/* The glass: a ring of linen-white metal with a soft drop, hidden until the mouse moves over the sheet. */
+.glass {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  left: 0;
+  width: clamp(180px, 16vw, 260px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--film);
+  box-shadow:
+    0 0 0 2px color-mix(in oklab, var(--linen) 82%, transparent),
+    0 0 0 7px color-mix(in oklab, var(--rebate) 70%, transparent),
+    0 28px 44px -16px var(--shadow-deep);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+  transition: opacity var(--dur-fast) var(--ease-out);
+}
+.host[data-loupe] .glass {
+  opacity: 1;
+}
+
+/* Hairline reticle at the centre, like the scale etched in a loupe. */
+.glass::after {
+  content: "";
+  position: absolute;
+  inset: 47% 47%;
+  border-radius: 50%;
+  border: 1px solid color-mix(in oklab, var(--linen) 70%, transparent);
+}
+
+/* The copy numbers its own frames, so the page's running count is not advanced twice. */
+.copy {
+  counter-reset: frame;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}

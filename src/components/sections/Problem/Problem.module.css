@@ -1,0 +1,138 @@
+/* A quiet passage after the dense hero: one roll with nothing on it yet, and a wide slip. */
+.problem {
+  --fw: clamp(160px, 12.2vw, 236px);
+  overflow: hidden;
+}
+
+/* The roll runs edge to edge; on phones it scrolls sideways under the thumb. */
+.roll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.roll::-webkit-scrollbar {
+  display: none;
+}
+.strip {
+  margin-left: calc(var(--fw) * -0.45);
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+}
+.cell > * {
+  grid-area: 1 / 1;
+}
+/* Frames carrying a note are printed down so the pencil reads over them. */
+.dim :global(img) {
+  filter: var(--sepia) brightness(0.42);
+}
+.cross {
+  z-index: 1;
+  width: 62%;
+  height: 86%;
+  --sw: 4.5;
+}
+.keep {
+  z-index: 1;
+  width: 96%;
+  height: 100%;
+  --sw: 3.5;
+}
+
+.note {
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  text-align: center;
+  rotate: -3deg;
+}
+.note :global(.hand) {
+  font-size: clamp(1.5rem, 1.3rem + 0.5vw, 1.85rem);
+}
+.cell:nth-child(5) .note {
+  rotate: 2deg;
+}
+
+.num {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  font-family: var(--font-hand);
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--pencil-blue);
+}
+.numRing {
+  position: absolute;
+  inset: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  --sw: 4.5;
+}
+
+.verdict {
+  z-index: 1;
+  max-width: 9ch;
+  text-align: center;
+  rotate: -5deg;
+  color: var(--pencil-red-light);
+}
+
+/* ---------- The slip ---------- */
+.slip {
+  --rot: 0.5deg;
+  margin-top: calc(var(--space-l) * -0.4);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--space-l) clamp(32px, 5vw, 88px);
+  align-items: start;
+}
+
+.text {
+  display: grid;
+  gap: var(--space-m);
+}
+
+.callout {
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.65rem);
+  line-height: 1.32;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.callout strong {
+  font-weight: 700;
+}
+/* Pencil underline that follows the phrase across line breaks. */
+.marked {
+  padding-bottom: 0.14em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cpath d='M1 5C20 3 40 6 60 4S100 3 119 5' fill='none' stroke='%23a3202a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E")
+    0 100% / 120px 0.32em repeat-x;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media (max-width: 860px) {
+  .problem {
+    --fw: clamp(150px, 46vw, 220px);
+  }
+  .roll {
+    scroll-snap-type: x proximity;
+  }
+  .strip {
+    margin-left: 0;
+    padding-inline-end: var(--gutter);
+  }
+  .cell {
+    scroll-snap-align: center;
+  }
+  .slip {
+    grid-template-columns: 1fr;
+    --rot: -0.4deg;
+  }
+}

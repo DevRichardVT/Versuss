@@ -1,0 +1,105 @@
+.run {
+  --rail-w: clamp(26px, 2.6vw, 38px);
+  --wrap-left: max(var(--gutter), calc((100% - var(--max)) / 2));
+  --reg: color-mix(in oklab, var(--linen) 5.5%, transparent);
+  position: relative;
+}
+
+/* Frame register: a hairline at every column start and every frame row, aligned with .wrap. */
+.register {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--wrap-left);
+  width: min(100% - 2 * var(--gutter), var(--max));
+  background-image:
+    linear-gradient(to right, var(--reg) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--reg) 1px, transparent 1px);
+  background-size:
+    calc((100% + var(--col-gap)) / 12) 100%,
+    100% var(--pitch);
+  pointer-events: none;
+}
+
+/* Rails: rebate with a column of perforations on the inner side, edge print on the outer. */
+.rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: var(--rail-w);
+  background: var(--rebate);
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.rail::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 34%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' preserveAspectRatio='none'%3E%3Crect x='0' y='2.4' width='10' height='5.2' rx='1.2' fill='%23362f29'/%3E%3C/svg%3E")
+    0 0 / 100% var(--perf) repeat-y;
+}
+.left {
+  left: max(0px, calc(var(--wrap-left) - var(--rail-w) - 14px));
+}
+.left::before {
+  right: 12%;
+}
+.right {
+  right: max(0px, calc(var(--wrap-left) - var(--rail-w) - 14px));
+}
+.right::before {
+  left: 12%;
+}
+
+.num,
+.brand {
+  position: absolute;
+  writing-mode: vertical-rl;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  color: var(--amber);
+  white-space: nowrap;
+}
+.num {
+  counter-increment: frame;
+  left: 4px;
+  margin-top: calc(var(--pitch) - 34px);
+  rotate: 180deg;
+}
+.num::before {
+  content: counter(frame);
+}
+.brand {
+  right: 4px;
+  letter-spacing: 0.32em;
+}
+
+@media (max-width: 860px) {
+  .run {
+    --rail-w: 11px;
+  }
+  .left {
+    left: 0;
+  }
+  .right {
+    right: 0;
+  }
+  .rail::before {
+    width: 60%;
+    left: 20%;
+    right: auto;
+  }
+  /* Too narrow to print on: the numerals still count, they just are not shown. */
+  .num,
+  .brand {
+    visibility: hidden;
+  }
+  .register {
+    display: none;
+  }
+}

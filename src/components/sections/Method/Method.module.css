@@ -1,0 +1,111 @@
+/* The method as a printed programme: four acts on a long linen sheet, struck through in pencil as they pass,
+   beside a pinned slip that stays in view on wide screens. */
+/* On the sheet's register: intro on columns 1-5, the programme on 7-12. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-l) var(--col-gap);
+  align-items: start;
+}
+
+.introCol {
+  grid-column: 1 / span 5;
+  position: sticky;
+  top: calc(var(--header-h) + 40px);
+}
+.intro {
+  --rot: -0.4deg;
+}
+
+.programme {
+  grid-column: 7 / -1;
+  --rot: 0.3deg;
+  padding-block: clamp(36px, 4vw, 64px);
+}
+
+.margin {
+  position: absolute;
+  top: -22px;
+  right: 6%;
+  padding: 2px 12px 4px;
+  background: var(--linen);
+  color: var(--pencil-red-ink);
+  rotate: 3deg;
+  box-shadow: var(--slip-shadow);
+}
+
+.acts {
+  counter-reset: act;
+}
+.act {
+  display: grid;
+  grid-template-columns: clamp(52px, 5vw, 76px) minmax(0, 1fr);
+  column-gap: clamp(12px, 1.6vw, 24px);
+  padding-block: clamp(26px, 3vw, 44px);
+}
+.act + .act {
+  border-top: 1px solid color-mix(in oklab, var(--carbon) 18%, transparent);
+}
+
+.num {
+  grid-row: span 2;
+  padding-top: 0.35em;
+  font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  color: var(--dusk);
+}
+
+.actTitle {
+  position: relative;
+  justify-self: start;
+  font-size: clamp(2.2rem, 1.5rem + 2.4vw, 3.9rem);
+  line-height: 1;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  transition: color var(--dur-slow) var(--ease-out);
+}
+.actText {
+  margin-top: 12px;
+  max-width: 44ch;
+  font-size: var(--text-body);
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+/* Strike-through drawn across the act's title once it has passed. */
+.strike {
+  position: absolute;
+  left: -4%;
+  top: 50%;
+  width: 108%;
+  height: 0.32em;
+  translate: 0 -40%;
+  --sw: 5;
+}
+.strike path {
+  stroke: var(--pencil-red-ink);
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 650ms var(--ease-pencil);
+}
+.act[data-passed] .strike path {
+  stroke-dashoffset: 0;
+}
+.act[data-passed] .actTitle {
+  color: color-mix(in oklab, var(--ink) 62%, var(--linen));
+}
+
+@media (max-width: 960px) {
+  .introCol,
+  .programme {
+    grid-column: 1 / -1;
+  }
+  .introCol {
+    position: static;
+  }
+  .programme {
+    margin-top: var(--space-l);
+  }
+}

@@ -1,0 +1,136 @@
+/* The big moment: three enlargements pulled from the sheet, printed in colour on linen paper. */
+.top {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-l) var(--col-gap);
+}
+
+.lead {
+  grid-column: 1 / span 5;
+  grid-row: 1;
+  align-self: center;
+  --rot: -0.4deg;
+  display: grid;
+  gap: var(--space-m);
+}
+.word {
+  font-size: clamp(2.6rem, 1.4rem + 4.2vw, 5.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+.text {
+  max-width: 40ch;
+  font-size: clamp(1.15rem, 1.02rem + 0.4vw, 1.35rem);
+  line-height: 1.45;
+  font-weight: 300;
+  color: var(--ink);
+}
+.text strong {
+  font-weight: 700;
+}
+
+/* The list dissolves into the section grid: one large print beside the slip, two below it. */
+.prints {
+  display: contents;
+}
+
+/* Work print: the enlarged frame with its black rebate and edge print, on a thin linen border. */
+.print {
+  position: relative;
+}
+.print:nth-child(1) {
+  grid-column: 6 / -1;
+  grid-row: 1;
+  rotate: 0.5deg;
+}
+.print:nth-child(2) {
+  grid-column: 1 / span 6;
+  grid-row: 2;
+  rotate: -0.5deg;
+}
+.print:nth-child(3) {
+  grid-column: 8 / -1;
+  grid-row: 2;
+  rotate: 0.4deg;
+  margin-top: calc(var(--pitch) / 2);
+}
+
+.paper {
+  position: relative;
+  padding: 5px;
+  background: var(--paper-bright);
+  box-shadow: var(--slip-shadow);
+}
+.photo {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border: clamp(8px, 0.9vw, 12px) solid var(--rebate);
+  border-bottom-width: clamp(22px, 2vw, 28px);
+  background: var(--frame-dark);
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.crop {
+  position: absolute;
+  inset: 7%;
+  width: 86%;
+  height: 86%;
+  --sw: 2;
+}
+.crop path {
+  stroke: var(--pencil-red);
+}
+.edge {
+  position: absolute;
+  left: calc(5px + clamp(8px, 0.9vw, 12px));
+  bottom: calc(5px + 7px);
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  line-height: 1;
+  color: var(--amber);
+}
+.edge i {
+  width: 0.62em;
+  height: 0.7em;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+/* The caption is a slip laid across the print's lower edge. */
+.caption {
+  position: relative;
+  width: fit-content;
+  max-width: 82%;
+  margin: -18px clamp(12px, 3%, 28px) 0 auto;
+  padding: 10px 16px 12px;
+  background: var(--linen);
+  color: var(--ink);
+  box-shadow: var(--slip-shadow);
+  rotate: -1deg;
+  font-size: var(--text-h3);
+  line-height: 1.2;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 860px) {
+  .lead,
+  .print:nth-child(n) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    margin: 0;
+  }
+  .print:nth-child(2) {
+    margin-left: 8%;
+  }
+  .print:nth-child(3) {
+    margin-right: 8%;
+  }
+}

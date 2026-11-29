@@ -1,0 +1,99 @@
+.header {
+  position: fixed;
+  z-index: 40;
+  inset: 0 0 auto;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-m);
+  padding-inline: var(--gutter);
+  transition: background-color var(--dur-base) var(--ease-out);
+}
+/* Scrolled: a band of film base whose lower edge is a perforated rail. */
+.header[data-compact] {
+  background: var(--rebate);
+}
+.header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -9px;
+  height: 9px;
+  background: var(--rebate)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' preserveAspectRatio='none'%3E%3Crect x='2.4' y='2' width='5.2' height='5' rx='1' fill='%23362f29'/%3E%3C/svg%3E")
+    0 0 / 26px 100% repeat-x;
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-out);
+  pointer-events: none;
+}
+.header[data-compact]::after {
+  opacity: 1;
+}
+
+.brand {
+  display: block;
+  width: clamp(118px, 11vw, 160px);
+  flex: none;
+}
+.brand img {
+  width: 100%;
+  height: auto;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 32px);
+}
+
+.link {
+  position: relative;
+  padding-block: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--on-film);
+  text-decoration: none;
+}
+.under {
+  position: absolute;
+  left: -4%;
+  bottom: 2px;
+  width: 108%;
+  height: 8px;
+  --sw: 7;
+}
+.link .under path {
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 420ms var(--ease-pencil);
+}
+@media (hover: hover) {
+  .link:hover .under path {
+    stroke-dashoffset: 0;
+  }
+}
+.link:focus-visible .under path {
+  stroke-dashoffset: 0;
+}
+
+@media (max-width: 600px) {
+  .link {
+    display: none;
+  }
+}
+
+/* Small phones: smaller wordmark, the pill drops its arrow so the bar never overflows. */
+@media (max-width: 380px) {
+  .header {
+    gap: var(--space-xs);
+  }
+  .brand {
+    width: 104px;
+  }
+  .nav :global(svg) {
+    display: none;
+  }
+  .nav > a[data-cta] {
+    padding-inline: 16px;
+    font-size: 0.9rem;
+  }
+}

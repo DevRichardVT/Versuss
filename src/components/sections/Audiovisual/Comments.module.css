@@ -1,0 +1,171 @@
+.comments {
+  margin-top: clamp(80px, 9vw, 140px);
+}
+
+.label {
+  font-size: var(--text-h3);
+  font-weight: 300;
+  color: var(--on-film);
+}
+
+/* Slips laid on the register: four columns each, the second row stepped one column in,
+   vertical steps in quarters of a frame row. */
+.board {
+  margin-top: var(--space-l);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-l) var(--col-gap);
+  align-items: start;
+}
+.item {
+  grid-column: span 4;
+}
+.item:nth-child(1) {
+  rotate: -0.6deg;
+}
+.item:nth-child(2) {
+  rotate: 0.5deg;
+  margin-top: calc(var(--pitch) / 4);
+}
+.item:nth-child(3) {
+  rotate: -0.3deg;
+}
+.item:nth-child(4) {
+  grid-column: 2 / span 4;
+  rotate: 0.6deg;
+}
+.item:nth-child(5) {
+  grid-column: 7 / span 4;
+  rotate: -0.5deg;
+  margin-top: calc(var(--pitch) / 4);
+}
+
+.slip {
+  position: relative;
+  --pencil-red: var(--pencil-red-ink);
+  --pencil-blue: var(--dusk);
+  --pencil-red-light: var(--pencil-red-ink);
+  padding: 24px 22px 18px;
+  background: var(--linen);
+  color: var(--ink);
+  box-shadow: var(--slip-shadow);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex: none;
+}
+.who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  font-size: var(--text-small);
+}
+.user {
+  font-weight: 700;
+}
+.meta {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.text {
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.foot {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+.foot:empty {
+  display: none;
+}
+.byAuthor {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.heart {
+  width: 15px;
+  height: 15px;
+  color: var(--pencil-red-ink);
+}
+.count {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  margin-left: 6px;
+  color: var(--ink);
+}
+.countRing {
+  position: absolute;
+  inset: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  --sw: 5;
+}
+.countRing path {
+  stroke: var(--pencil-red-ink);
+}
+
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: var(--space-xl);
+  padding-block: 10px;
+  font-weight: 600;
+  color: var(--on-film);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--linen) 40%, transparent);
+}
+.sourceIcon {
+  width: 18px;
+  height: 18px;
+  transition: translate var(--dur-base) var(--ease-out);
+}
+@media (hover: hover) {
+  .source:hover {
+    text-decoration-color: var(--pencil-red-light);
+  }
+  .source:hover .sourceIcon {
+    translate: 4px 0;
+  }
+}
+
+@media (max-width: 960px) {
+  .item:nth-child(n) {
+    grid-column: span 6;
+    margin: 0;
+  }
+}
+@media (max-width: 600px) {
+  /* One column: the 12-col gaps alone outgrow a phone and push the stepped slips off-screen. */
+  .board {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .item:nth-child(n) {
+    grid-column: 1 / -1;
+  }
+  .item:nth-child(even) {
+    margin-left: 6%;
+  }
+  .item:nth-child(odd) {
+    margin-right: 6%;
+  }
+}

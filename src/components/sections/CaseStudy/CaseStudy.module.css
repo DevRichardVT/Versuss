@@ -1,0 +1,97 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(32px, 4vw, 64px) var(--col-gap);
+  align-items: start;
+}
+
+.story {
+  grid-column: 1 / span 7;
+  --rot: -0.4deg;
+}
+.logo {
+  width: clamp(180px, 16vw, 230px);
+  height: auto;
+  margin-bottom: var(--space-l);
+}
+
+/* Before and after as two slips pinned beside the story: crossed out, then ticked. */
+/* A subgrid of the register: "Antes" on columns 9-12, "Depois" one column further left. */
+.compare {
+  grid-column: 8 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  row-gap: var(--space-l);
+  padding-top: calc(var(--pitch) / 2);
+}
+.compare > div {
+  padding: clamp(22px, 2.4vw, 34px);
+}
+.before {
+  grid-column: 2 / -1;
+  --rot: 0.8deg;
+}
+.after {
+  grid-column: 1 / span 4;
+  --rot: -0.6deg;
+}
+.compare dt {
+  position: relative;
+  display: inline-block;
+  font-size: var(--text-h3);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.compare dd {
+  margin-top: 8px;
+  font-size: var(--text-body);
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+.mark {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 12px);
+  width: 40px;
+  height: 34px;
+  translate: 0 -50%;
+  --sw: 5;
+}
+.mark path {
+  stroke: var(--pencil-red-ink);
+}
+.after .mark path {
+  stroke: var(--dusk);
+}
+
+.media {
+  grid-column: 1 / -1;
+  margin-top: clamp(24px, 4vw, 64px);
+}
+
+@media (max-width: 960px) {
+  .story,
+  .compare {
+    grid-column: 1 / -1;
+  }
+  .compare {
+    padding-top: 0;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-m);
+  }
+  .before,
+  .after {
+    grid-column: auto;
+  }
+}
+@media (max-width: 600px) {
+  .compare {
+    grid-template-columns: 1fr;
+  }
+  .before {
+    margin-right: 8%;
+  }
+  .after {
+    margin-left: 8%;
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "prompt": "Sourced: still at 20s from the client-supplied Autotec case video 'Formação de mecânicos' (videos-originais/formacao-mecanicos.mp4, 720x1280), cropped 720x480 at y=380 with ffmpeg and scaled to 480x320 webp q72. Contact-sheet frame A2; sepia is applied in CSS, not baked.",
+  "createdAt": "2026-11-29T18:16:16.006Z"
+}

@@ -1,0 +1,60 @@
+/* Shared by every section below the hero: the table's rhythm, the linen slip, set type on paper. */
+.section {
+  position: relative;
+  padding-block: var(--space-section);
+}
+
+/* Sections share one ground, so the seam between two needs less air than a section's own edge. */
+.section + .section {
+  padding-top: calc(var(--space-section) * 0.55);
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--max));
+  margin-inline: auto;
+}
+
+/* A slip of linen paper laid on the sheet: soft drop, a slight hand-placed turn (--rot). */
+.slip {
+  position: relative;
+  --pencil-red: var(--pencil-red-ink);
+  --pencil-blue: var(--dusk);
+  --pencil-red-light: var(--pencil-red-ink);
+  background: var(--linen);
+  color: var(--ink);
+  box-shadow: var(--slip-shadow);
+  padding: clamp(26px, 3.2vw, 52px);
+  rotate: var(--rot, -0.6deg);
+}
+
+.h2 {
+  font-size: var(--text-h2);
+  line-height: var(--lh-h2);
+  font-weight: 300;
+  letter-spacing: -0.022em;
+}
+.h2 strong {
+  font-weight: 800;
+}
+
+.body {
+  max-width: 62ch;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--ink-muted);
+}
+.body strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+.h2 + .body,
+.body + .body {
+  margin-top: var(--space-s);
+}
+.h2 + .body {
+  margin-top: var(--space-m);
+}
+
+.action {
+  margin-top: var(--space-l);
+}
